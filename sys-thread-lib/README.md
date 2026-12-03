@@ -345,6 +345,7 @@
 #### 要点
 
 - 介绍：[Zephyr 会成为物联网时代 RTOS 的佼佼者？](https://mp.weixin.qq.com/s/TiFY68XX3x6trfffo5hvKQ)
+- 原生提供两种模拟硬件的运行方案：QEMU 和 native_sim，它们的区别可参考 [Zephyr 高级玩法：没有硬件让你直接开跑！](https://mp.weixin.qq.com/s/EzH2UPPjAodinf0iN3ozmA)
 
 ---
 

@@ -345,6 +345,7 @@
 #### Key Points
 
 - Introduction: [Will Zephyr become a leader among RTOSs in the IoT era?](https://mp.weixin.qq.com/s/TiFY68XX3x6trfffo5hvKQ)
+- Natively provides two ways to run on simulated hardware, QEMU and native_sim; for the differences between them, see [Advanced Zephyr: no hardware? Just run it directly!](https://mp.weixin.qq.com/s/EzH2UPPjAodinf0iN3ozmA)
 
 ---
 

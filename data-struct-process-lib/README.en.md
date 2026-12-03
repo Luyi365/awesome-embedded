@@ -158,10 +158,10 @@
 
 > How to achieve actual flow control (using UART transmission to the user layer as an example):
 > 1. Use UART+DMA for data transmission and reception;
-> 2. DMA continuously receives data at the UART end, then transfers it to the UART stream buffer when a specified condition is triggered;
-> 3. Packetize the stream data and submit it to the UART queue buffer;
-> 4. Suspend the data-processing thread and start receive processing (serialization) when data appears in the UART queue buffer;
-> 5. The reverse is the same: user data is first sent to the user queue buffer, then received by the data-processing area (deserialization), and finally sent through UART by DMA;
+> 2. DMA continuously handles data reception on the UART side, and each time a reception completes, it transfers the data into the stream buffer to await processing;
+> 3. Split the stream data into packets by specified markers, then submit them to the queue buffer;
+> 4. The data-processing thread usually stays suspended and starts receive processing (serialization) once it detects data in the queue buffer;
+> 5. The reverse works the same way: user data is first sent to the user queue buffer, then received by the data-processing area (deserialization), and finally handed to DMA to be sent out through UART;
 > 
 > ![CMSIS-Stream-Graph](CMSIS-Stream-Graph.gif)
 
@@ -190,6 +190,17 @@
 ---
 
 ## Data Structure Collections
+
+### LyDSS
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/Luyi365/LyDSS)](https://github.com/Luyi365/LyDSS/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Luyi365/LyDSS)](https://github.com/Luyi365/LyDSS/commits) | [![GitHub License](https://img.shields.io/github/license/Luyi365/LyDSS)]()
+
+**Link** - [Luyi365/LyDSS: Luyi DataStore Struct — a set of C container implementations for embedded systems.](https://github.com/Luyi365/LyDSS)  
+**Features** - Collection library with a very comprehensive range of containers, offering a dozen or so types such as pools, queues, streams, and tables; the containers are independent of each other and can be called on their own.  
+
+#### Key Points
+
+---
 
 ### uthash
 

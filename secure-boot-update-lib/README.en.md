@@ -178,6 +178,8 @@
 
 #### Key Points
 
+- Usage guide: [In the all-in-AI era, I'm still sticking to hand-crafting my bootloader](https://mp.weixin.qq.com/s/oN0jrqesN2sDaaSfIgineQ)
+
 ---
 
 ### MCUboot

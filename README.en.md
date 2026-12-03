@@ -21,6 +21,7 @@ A good open-source project is the result of community effort. If anything below 
 
 - [ ] Add a maker-project category
 - [ ] Add a tools category
+- [ ] Add related skills, knowledge bases, and more
 - [ ] Open up the repositories in the list that require access permissions
 
 ---
@@ -196,6 +197,7 @@ A good open-source project is the result of community effort. If anything below 
 
 ### [Data Structure Collections](./data-struct-process-lib/README.en.md#data-structure-collections)
 
+- [LyDSS](./data-struct-process-lib/README.en.md#lydss) - Collection library with a very comprehensive range of containers, offering a dozen or so types such as pools, queues, streams, and tables; the containers are independent of each other and can be called on their own.
 - [uthash](./data-struct-process-lib/README.en.md#uthash) - Provides data-structure libraries for hashes, lists, rings, and more; header-only.
 
 ### [Databases](./data-struct-process-lib/README.en.md#databases)
@@ -438,6 +440,7 @@ A good open-source project is the result of community effort. If anything below 
 - [foolrenderer](./ui-menu-lib/README.en.md#foolrenderer) - Software renderer implemented in C that does not depend on graphics libraries. In only a few thousand lines of code, it implements a set of OpenGL-like basic graphics features and real-time rendering techniques for game development, such as shadows, tangent-space normal mapping, and physically based material systems.
 - [EmberGL](./ui-menu-lib/README.en.md#embergl) - OpenGL-like real-time 2D / 3D raster rendering library for MCU.
 - [Cairo](./ui-menu-lib/README.en.md#cairo) - A 2D graphics library that supports multiple outputs and provides PostScript- and PDF-like drawing methods. It is primarily intended for PCs but can also be ported to embedded chips.
+- [SGL](./ui-menu-lib/README.en.md#sgl) - Cross-platform all-in-one UI library for low-resource devices, with rendering capabilities such as partial screen refresh, multiple color depths, and prebuilt widgets, plus physical event management, font tools, file system integration, and more. Features can be trimmed through configuration options, making it a modern library that can be as small or as large as you need. I really like this kind of architecture.
 
 ### [Acceleration](./ui-menu-lib/README.en.md#acceleration)
 
@@ -454,6 +457,7 @@ A good open-source project is the result of community effort. If anything below 
 
 - [MCUFont](./ui-menu-lib/README.en.md#mcufont) - Library dedicated to fonts, implementing font compression, decompression, and text rendering (adjustment).
 - [Unicorn](./ui-menu-lib/README.en.md#unicorn) - C99-based Unicode encoding and decoding library that provides basic algorithms and functionality for this encoding.
+- [PixelFonts](./ui-menu-lib/README.en.md#pixelfonts) - Condensed bitmap font library for small screens, covering sizes from 5×5 to 21×11 pixels, available in both AdafruitGFX and u8g2 formats plus BDF files.
 
 ### [Menu Frameworks](./ui-menu-lib/README.en.md#menu-frameworks)
 
@@ -499,10 +503,6 @@ A good open-source project is the result of community effort. If anything below 
 - [platform_dev](./kernel-framework-lib/README.en.md#platform_dev) - Simplified driver framework modeled on Linux. Its design does not use dynamic memory allocation, making it suitable for chips with limited resources.
 - [c-periphery](./kernel-framework-lib/README.en.md#c-periphery) - Linux-based hardware peripheral abstraction-layer template.
 
-### [Sensor Frameworks](./kernel-framework-lib/README.en.md#sensor-frameworks)
-
-- ~~[senser_algorithm](./kernel-framework-lib/README.en.md#senser_algorithm) - Sensor-data processing framework for RTOS.~~ (pending release)
-
 ### [Module Frameworks](./kernel-framework-lib/README.en.md#module-frameworks)
 
 - [RIL](./kernel-framework-lib/README.en.md#ril) - Wireless communication module (GSM/GPRS/CatM1/NB-Iot) management software developed specifically for embedded platforms.
@@ -540,6 +540,7 @@ A good open-source project is the result of community effort. If anything below 
 - [Unity](./exception-test-lib/README.en.md#unity) - Unit testing framework written in C and focused on embedded toolchains.
 - [greatest](./exception-test-lib/README.en.md#greatest) - A compact C testing system that uses instrumentation/coverage testing, and can run with other programs.
 - [Catch2](./exception-test-lib/README.en.md#catch2) - A popular C++ unit testing framework, designed to be lightweight, easy to use, and dependency-free.
+- [FFF](./exception-test-lib/README.en.md#fff) - Testing framework for creating fake C functions, taking over the original functions to customize test implementations and capture test results.
 
 ---
 
@@ -707,6 +708,7 @@ A good open-source project is the result of community effort. If anything below 
 ### [Driver](./chip-toolchain-lib/README.en.md#driver)
 
 - [LibDriver](./chip-toolchain-lib/README.en.md#libdriver) - An open-source driver-development organization containing driver libraries for all common peripheral modules (140+).
+- [no-OS](./chip-toolchain-lib/README.en.md#no-os) - Provides a general-purpose peripheral driver framework for embedded devices without an OS, plus project examples for many peripheral modules, making it easy to quickly set up and evaluate projects.
 
 ---
 
@@ -737,10 +739,12 @@ A good open-source project is the result of community effort. If anything below 
 ### [Rust](./engine-sim-lib/README.en.md#rust)
 
 - [Rust Embedded](./engine-sim-lib/README.en.md#rust-embedded) - Focuses on improving the end-to-end experience of using Rust in resource-constrained environments and on nontraditional platforms.
+- [Ariel OS](./engine-sim-lib/README.en.md#ariel-os) - An IoT system that provides a Rust runtime, bringing together many other embedded Rust projects.
 
 ### [JavaScript](./engine-sim-lib/README.en.md#javascript)
 
 - [mJS](./engine-sim-lib/README.en.md#mjs) - JavaScript engine specifically for microcontrollers, with a small footprint (RAM: 1k, ROM: 50k) and based on the ES6 standard.
+- [MicroQuickJS](./engine-sim-lib/README.en.md#microquickjs) - The legendary Fabrice Bellard's JS engine library for embedded systems, using 10K RAM and 100K ROM and supporting something close to the ES5 standard.
 
 ### [Arduino](./engine-sim-lib/README.en.md#arduino)
 
@@ -777,10 +781,12 @@ For this reason, the collection is divided into three types: single-purpose, int
 
 - [zhengnianli/EmbedSummary: A curated collection of quality embedded resources](https://github.com/zhengnianli/EmbedSummary) (not updated for a long time)
 - [nhivp/Awesome-Embedded: A curated list of awesome embedded programming.](https://github.com/nhivp/Awesome-Embedded)
+- [Arm Keil | CMSIS Packs](https://www.keil.arm.com/packs/) (CMSIS-Pack distribution packages)
 - [ESP Component Registry](https://components.espressif.com) (ESP32 component library)
 - [Arduino Library List - Arduino Libraries](https://www.arduinolibraries.info) (other vendors' chips need a ported [Arduino core](./engine-sim-lib/README.en.md#arduinocore-api))
 - [mim — MicroPython Package Manager & Directory](https://checkmim.com) (based on MicroPython)
 - [fffaraz/awesome-cpp: A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.](https://github.com/fffaraz/awesome-cpp) (general-purpose C/C++, not optimized for embedded)
+- [colibri / colibri · GitLab](https://gitlab.com/colibri-cern/colibri) (VHDL libraries for FPGAs)
 
 ---
 

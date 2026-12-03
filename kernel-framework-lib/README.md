@@ -168,17 +168,6 @@
 
 ---
 
-## 传感器框架
-
-### senser_algorithm
-
-**链接**：[传感器 + 算法处理框架: 适用于 RTOS 的传感器数据处理框架。](https://gitee.com/Luyi365/senser_algorithm)  
-**特征**：适用于 RTOS 的传感器数据处理框架。  
-
-#### 要点
-
----
-
 ## 模组框架
 
 ### RIL

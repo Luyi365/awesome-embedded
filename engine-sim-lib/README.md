@@ -131,7 +131,7 @@
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/pikasTech/PikaPython)](https://github.com/pikasTech/PikaPython/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/pikasTech/PikaPython)](https://github.com/pikasTech/PikaPython/commits) | [![GitHub License](https://img.shields.io/github/license/pikasTech/PikaPython)]()
 
-**链接**：[嵌入式脚本组件](https://pikapython.com/)  
+**链接**：[PikaPython | 超轻量级嵌入式 Python 解释器](https://pikapython.com/)  
 **特征**：超轻量级 python 引擎，零依赖，零配置，使用 Python 代替 C 开发。具有大量的中文文档和视频资料。  
 
 #### 要点
@@ -149,6 +149,19 @@
 
 ---
 
+### Ariel OS
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/ariel-os/ariel-os)](https://github.com/ariel-os/ariel-os/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/ariel-os/ariel-os)](https://github.com/ariel-os/ariel-os/commits) | [![GitHub License](https://img.shields.io/github/license/ariel-os/ariel-os)]()
+
+**链接**：[Ariel OS](https://ariel-os.org/)  
+**特征**：提供 Rust 运行时的 IoT 系统，集合了很多其他嵌入式 Rust 项目。  
+
+#### 要点
+
+- 硬件支持：[Hardware & Functionality Support Overview - Ariel OS manual](https://ariel-os.github.io/ariel-os/dev/docs/book/hardware-functionality-support.html)
+
+---
+
 ## JavaScript
 
 ### mJS
@@ -157,6 +170,17 @@
 
 **链接**：[cesanta/mjs: Embedded JavaScript engine for C/C++](https://github.com/cesanta/mjs)  
 **特征**：专用于微控制器的 JavaScript 引擎，空间占用量小（RAM:1k,ROM:50k），基于 ES6 标准。  
+
+#### 要点
+
+---
+
+### MicroQuickJS
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/bellard/mquickjs)](https://github.com/bellard/mquickjs/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/bellard/mquickjs)](https://github.com/bellard/mquickjs/commits) | [![GitHub License](https://img.shields.io/github/license/bellard/mquickjs)]()
+
+**链接**：[bellard/mquickjs: Public repository of the Micro QuickJS Javascript Engine](https://github.com/bellard/mquickjs)  
+**特征**：Fabrice Bellard 大神面向嵌入式系统开发的 JS 引擎库，占用 10K RAM、100K ROM，支持近似于 ES5 标准。  
 
 #### 要点
 

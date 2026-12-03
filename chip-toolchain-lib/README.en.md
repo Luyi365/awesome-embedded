@@ -138,3 +138,14 @@
 #### Key Points
 
 ---
+
+### no-OS
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/analogdevicesinc/no-OS)](https://github.com/analogdevicesinc/no-OS/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/analogdevicesinc/no-OS)](https://github.com/analogdevicesinc/no-OS/commits) | [![GitHub License](https://img.shields.io/github/license/analogdevicesinc/no-OS)]()
+
+**Link** - [analogdevicesinc/no-OS: Software drivers in C for systems without an operating system](https://github.com/analogdevicesinc/no-OS)  
+**Features** - Provides a general-purpose peripheral driver framework for embedded devices without an OS, plus project examples for many peripheral modules, making it easy to quickly set up and evaluate projects.  
+
+#### Key Points
+
+---

@@ -158,10 +158,10 @@
 
 > 怎么做到真正的流控：（以 UART 向用户层传输为例）
 > 1. UART+DMA 进行数据收发；
-> 2. DMA 永远进行 UART 端的数据接收工作，触发指定条件后将其数据转移到 UART 流缓冲区；
-> 3. 将流数据进行分包后再提交到 UART 队列缓存中；
-> 4. 数据处理线程挂起，当发现 UART 队列缓存中有数据后启动接收处理（序列化）；
-> 5. 反过来一样，用户数据先发送到用户队列缓存区，之后数据处理区进行接收处理（反序列化），再给到 DMA 由 UART 发生出去；
+> 2. DMA 持续执行 UART 端的数据接收工作，接收一次完成后将其数据转移到流缓冲区中待定；
+> 3. 将流数据进行指定标识分包后，再提交到队列缓存中；
+> 4. 数据处理线程通常处于挂起状态，当监控到队列缓存中有数据后启动接收处理（序列化）；
+> 5. 反过来也一样，用户数据先发送到用户队列缓存区，之后数据处理区进行接收处理（反序列化），再给到 DMA 由 UART 发出；
 > 
 > ![CMSIS-Stream-Graph](CMSIS-Stream-Graph.gif)
 
@@ -190,6 +190,17 @@
 ---
 
 ## 数据结构集合
+
+### LyDSS
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/Luyi365/LyDSS)](https://github.com/Luyi365/LyDSS/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Luyi365/LyDSS)](https://github.com/Luyi365/LyDSS/commits) | [![GitHub License](https://img.shields.io/github/license/Luyi365/LyDSS)]()
+
+**链接**：[Luyi365/LyDSS: Luyi DataStore Struct —— 一组面向嵌入式的 C 容器实现。](https://github.com/Luyi365/LyDSS)  
+**特征**：容器种类十分全面的集合库，提供池、队列、流、表等十几种类型，各容器之间互不依赖，可独立调用。  
+
+#### 要点
+
+---
 
 ### uthash
 

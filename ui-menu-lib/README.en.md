@@ -166,6 +166,8 @@
 
 #### Key Points
 
+- Does not support multiple languages or font anti-aliasing;
+
 ---
 
 ### LingLongGUI
@@ -453,6 +455,17 @@
 
 ---
 
+### SGL
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/sgl-org/sgl)](https://github.com/sgl-org/sgl/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/sgl-org/sgl)](https://github.com/sgl-org/sgl/commits) | [![GitHub License](https://img.shields.io/github/license/sgl-org/sgl)]()
+
+**Link** - [sgl-org/sgl: A modern GUI library for embedded systems](https://github.com/sgl-org/sgl)  
+**Features** - Cross-platform all-in-one UI library for low-resource devices, with rendering capabilities such as partial screen refresh, multiple color depths, and prebuilt widgets, plus physical event management, font tools, file system integration, and more. Features can be trimmed through configuration options, making it a modern library that can be as small or as large as you need. I really like this kind of architecture.  
+
+#### Key Points
+
+---
+
 ## Acceleration
 
 ### Arm-2D
@@ -539,6 +552,17 @@
 
 **Link** - [Unicorn: Embeddable Unicode® Algorithms | Railgun](https://railgunlabs.com/unicorn)  
 **Features** - C99-based Unicode encoding and decoding library that provides basic algorithms and functionality for this encoding.  
+
+#### Key Points
+
+---
+
+### PixelFonts
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/mcer12/PixelFonts)](https://github.com/mcer12/PixelFonts/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/mcer12/PixelFonts)](https://github.com/mcer12/PixelFonts/commits) | [![GitHub License](https://img.shields.io/github/license/mcer12/PixelFonts)]()
+
+**Link** - [mcer12/PixelFonts: Pixel perfect AdafruitGFX & u8g2 fonts for the tiniest displays](https://github.com/mcer12/PixelFonts)  
+**Features** - Condensed bitmap font library for small screens, covering sizes from 5×5 to 21×11 pixels, available in both AdafruitGFX and u8g2 formats plus BDF files.  
 
 #### Key Points
 

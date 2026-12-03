@@ -168,17 +168,6 @@
 
 ---
 
-## Sensor Frameworks
-
-### senser_algorithm
-
-**Link** - [Sensor + Algorithm Processing Framework: A sensor-data processing framework for RTOS.](https://gitee.com/Luyi365/senser_algorithm)  
-**Features** - Sensor-data processing framework for RTOS.  
-
-#### Key Points
-
----
-
 ## Module Frameworks
 
 ### RIL

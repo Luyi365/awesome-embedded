@@ -166,6 +166,8 @@
 
 #### 要点
 
+- 不支持多语言和字体抗锯齿；
+
 ---
 
 ### LingLongGUI
@@ -453,6 +455,17 @@
 
 ---
 
+### SGL
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/sgl-org/sgl)](https://github.com/sgl-org/sgl/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/sgl-org/sgl)](https://github.com/sgl-org/sgl/commits) | [![GitHub License](https://img.shields.io/github/license/sgl-org/sgl)]()
+
+**链接**：[sgl-org/sgl: A modern GUI library for embedded systems](https://github.com/sgl-org/sgl)  
+**特征**：适用于低资源设备的跨平台综合 UI 库，支持屏幕部分刷新、多色深、预置控件等渲染能力，还包含了物理事件管理、字体工具、文件系统对接等功能。可通过配置项进行功能裁剪，是一个可小可大的现代库，我很喜欢这种架构方式。  
+
+#### 要点
+
+---
+
 ## 加速
 
 ### Arm-2D
@@ -539,6 +552,17 @@
 
 **链接**：[Unicorn: Embeddable Unicode® Algorithms | Railgun](https://railgunlabs.com/unicorn)  
 **特征**：基于 C99 的 Unicode 编解码库，提供对此编码格式的基本算法和功能。  
+
+#### 要点
+
+---
+
+### PixelFonts
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/mcer12/PixelFonts)](https://github.com/mcer12/PixelFonts/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/mcer12/PixelFonts)](https://github.com/mcer12/PixelFonts/commits) | [![GitHub License](https://img.shields.io/github/license/mcer12/PixelFonts)]()
+
+**链接**：[mcer12/PixelFonts: Pixel perfect AdafruitGFX & u8g2 fonts for the tiniest displays](https://github.com/mcer12/PixelFonts)  
+**特征**：用于小屏的窄体点阵字库，覆盖 5×5 到 21×11 像素大小，提供 AdafruitGFX 与 u8g2 两种格式及 BDF 文件。  
 
 #### 要点
 

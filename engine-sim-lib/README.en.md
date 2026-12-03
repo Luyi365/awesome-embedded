@@ -131,7 +131,7 @@
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/pikasTech/PikaPython)](https://github.com/pikasTech/PikaPython/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/pikasTech/PikaPython)](https://github.com/pikasTech/PikaPython/commits) | [![GitHub License](https://img.shields.io/github/license/pikasTech/PikaPython)]()
 
-**Link** - [Embedded scripting component](https://pikapython.com/)  
+**Link** - [PikaPython | Ultra-lightweight embedded Python interpreter](https://pikapython.com/)  
 **Features** - An ultra-lightweight Python engine with zero dependencies and zero configuration that uses Python instead of C for development. It has extensive Chinese documentation and video materials.  
 
 #### Key Points
@@ -149,6 +149,19 @@
 
 ---
 
+### Ariel OS
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/ariel-os/ariel-os)](https://github.com/ariel-os/ariel-os/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/ariel-os/ariel-os)](https://github.com/ariel-os/ariel-os/commits) | [![GitHub License](https://img.shields.io/github/license/ariel-os/ariel-os)]()
+
+**Link** - [Ariel OS](https://ariel-os.org/)  
+**Features** - An IoT system that provides a Rust runtime, bringing together many other embedded Rust projects.  
+
+#### Key Points
+
+- Hardware support: [Hardware & Functionality Support Overview - Ariel OS manual](https://ariel-os.github.io/ariel-os/dev/docs/book/hardware-functionality-support.html)
+
+---
+
 ## JavaScript
 
 ### mJS
@@ -157,6 +170,17 @@
 
 **Link** - [cesanta/mjs: Embedded JavaScript engine for C/C++](https://github.com/cesanta/mjs)  
 **Features** - JavaScript engine specifically for microcontrollers, with a small footprint (RAM: 1k, ROM: 50k) and based on the ES6 standard.  
+
+#### Key Points
+
+---
+
+### MicroQuickJS
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/bellard/mquickjs)](https://github.com/bellard/mquickjs/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/bellard/mquickjs)](https://github.com/bellard/mquickjs/commits) | [![GitHub License](https://img.shields.io/github/license/bellard/mquickjs)]()
+
+**Link** - [bellard/mquickjs: Public repository of the Micro QuickJS Javascript Engine](https://github.com/bellard/mquickjs)  
+**Features** - The legendary Fabrice Bellard's JS engine library for embedded systems, using 10K RAM and 100K ROM and supporting something close to the ES5 standard.  
 
 #### Key Points
 

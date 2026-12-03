@@ -148,3 +148,16 @@
 #### 要点
 
 ---
+
+### FFF
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/meekrosoft/fff)](https://github.com/meekrosoft/fff/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/meekrosoft/fff)](https://github.com/meekrosoft/fff/commits) | [![GitHub License](https://img.shields.io/github/license/meekrosoft/fff)]()
+
+**链接**：[meekrosoft/fff: A testing micro framework for creating function test doubles](https://github.com/meekrosoft/fff)  
+**特征**：用于创建假 C 函数的测试框架，通过接管原函数来自定义测试实现和获取测试结果。  
+
+#### 要点
+
+- 使用介绍：[嵌入式轻量级 C 单测假函数库！让你的AI员工用起来](https://mp.weixin.qq.com/s/8Zvo_FRsNLJhzSP7RotuRA)
+
+---

@@ -178,6 +178,8 @@
 
 #### 要点
 
+- 使用介绍：[在all in AI的时代下，我依然在坚持手搓bootloader](https://mp.weixin.qq.com/s/oN0jrqesN2sDaaSfIgineQ)
+
 ---
 
 ### MCUboot

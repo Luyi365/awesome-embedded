@@ -148,3 +148,16 @@
 #### Key Points
 
 ---
+
+### FFF
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/meekrosoft/fff)](https://github.com/meekrosoft/fff/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/meekrosoft/fff)](https://github.com/meekrosoft/fff/commits) | [![GitHub License](https://img.shields.io/github/license/meekrosoft/fff)]()
+
+**Link** - [meekrosoft/fff: A testing micro framework for creating function test doubles](https://github.com/meekrosoft/fff)  
+**Features** - Testing framework for creating fake C functions, taking over the original functions to customize test implementations and capture test results.  
+
+#### Key Points
+
+- Usage guide: [A lightweight embedded C unit-test fake-function library! Put your AI employees to work with it](https://mp.weixin.qq.com/s/8Zvo_FRsNLJhzSP7RotuRA)
+
+---

@@ -21,6 +21,7 @@
 
 - [ ] 增加创客项目分类
 - [ ] 增加工具分类
+- [ ] 增加相关 skill、知识库等
 - [ ] 开放列表中需要权限的代码库
 
 ---
@@ -196,6 +197,7 @@
 
 ### [数据结构集合](./data-struct-process-lib/README.md#数据结构集合)
 
+- [LyDSS](./data-struct-process-lib/README.md#lydss)：容器种类十分全面的集合库，提供池、队列、流、表等十几种类型，各容器之间互不依赖，可独立调用。
 - [uthash](./data-struct-process-lib/README.md#uthash)：提供哈希、列表、环形等数据结构库，仅包含头文件。
 
 ### [数据库](./data-struct-process-lib/README.md#数据库)
@@ -438,6 +440,7 @@
 - [foolrenderer](./ui-menu-lib/README.md#foolrenderer)：用 C 语言实现的软件渲染器，不依赖图形库，仅用几千行代码，实现了一套类似 OpenGL 的基本图形功能，以及应用于游戏开发的实时渲染技术，如阴影、切线空间法线映射、基于物理的材质系统等。
 - [EmberGL](./ui-menu-lib/README.md#embergl)：用于 MCU 的类似于 OpenGL 的实时 2D / 3D 光栅渲染库。
 - [Cairo](./ui-menu-lib/README.md#cairo)：一个支持多输出的二维图形库，提供类似于 PostScript 和 PDF 的作图方式，主要适配在PC上，但也能够移植进嵌入式芯片中。
+- [SGL](./ui-menu-lib/README.md#sgl)：适用于低资源设备的跨平台综合 UI 库，支持屏幕部分刷新、多色深、预置控件等渲染能力，还包含了物理事件管理、字体工具、文件系统对接等功能。可通过配置项进行功能裁剪，是一个可小可大的现代库，我很喜欢这种架构方式。
 
 ### [加速](./ui-menu-lib/README.md#加速)
 
@@ -454,6 +457,7 @@
 
 - [MCUFont](./ui-menu-lib/README.md#mcufont)：专用于字体的库，实现字体压缩、解压缩和文本渲染（调节）功能。
 - [Unicorn](./ui-menu-lib/README.md#unicorn)：基于 C99 的 Unicode 编解码库，提供对此编码格式的基本算法和功能。
+- [PixelFonts](./ui-menu-lib/README.md#pixelfonts)：用于小屏的窄体点阵字库，覆盖 5×5 到 21×11 像素大小，提供 AdafruitGFX 与 u8g2 两种格式及 BDF 文件。
 
 ### [菜单框架](./ui-menu-lib/README.md#菜单框架)
 
@@ -499,10 +503,6 @@
 - [platform_dev](./kernel-framework-lib/README.md#platform_dev)：模仿 Linux 的简化版驱动框架，设计中不使用动态内存分配，适合低资源的芯片使用。
 - [c-periphery](./kernel-framework-lib/README.md#c-periphery)：基于 Linux 的硬件外设抽象层模板。
 
-### [传感器框架](./kernel-framework-lib/README.md#传感器框架)
-
-- ~~[senser_algorithm](./kernel-framework-lib/README.md#senser_algorithm)：适用于 RTOS 的传感器数据处理框架。~~（待发布）
-
 ### [模组框架](./kernel-framework-lib/README.md#模组框架)
 
 - [RIL](./kernel-framework-lib/README.md#ril)：专门为嵌入式平台开发的无线通信模组（GSM/GPRS/CatM1/NB-Iot）管理软件。
@@ -540,6 +540,7 @@
 - [Unity](./exception-test-lib/README.md#unity)：C 语言构建的单元测试框架，专注于使用嵌入式工具链。
 - [greatest](./exception-test-lib/README.md#greatest)：小巧的 C 语言测试系统，使用插桩/覆盖测试，可以与其他程序一起运行。
 - [Catch2](./exception-test-lib/README.md#catch2)：一个流行的 C++ 单元测试框架，它的设计目标是轻量、易用且无依赖。
+- [FFF](./exception-test-lib/README.md#fff)：用于创建假 C 函数的测试框架，通过接管原函数来自定义测试实现和获取测试结果。
 
 ---
 
@@ -707,6 +708,7 @@
 ### [Driver](./chip-toolchain-lib/README.md#driver)
 
 - [LibDriver](./chip-toolchain-lib/README.md#libdriver)：一个开源的驱动开发组织，包含了所有常用的外设模块驱动库（140+）。
+- [no-OS](./chip-toolchain-lib/README.md#no-os)：为无系统的嵌入式设备提供通用的外设驱动框架，并包含多种外设模块的工程示例，方便项目的快速搭建与评估。
 
 ---
 
@@ -737,10 +739,12 @@
 ### [Rust](./engine-sim-lib/README.md#rust)
 
 - [Rust Embedded](./engine-sim-lib/README.md#rust-embedded)：专注于改善在资源受限的环境和非传统平台中使用 Rust 的端到端体验。
+- [Ariel OS](./engine-sim-lib/README.md#ariel-os)：提供 Rust 运行时的 IoT 系统，集合了很多其他嵌入式 Rust 项目。
 
 ### [JavaScript](./engine-sim-lib/README.md#javascript)
 
 - [mJS](./engine-sim-lib/README.md#mjs)：专用于微控制器的 JavaScript 引擎，空间占用量小（RAM:1k,ROM:50k），基于 ES6 标准。
+- [MicroQuickJS](./engine-sim-lib/README.md#microquickjs)：Fabrice Bellard 大神面向嵌入式系统开发的 JS 引擎库，占用 10K RAM、100K ROM，支持近似于 ES5 标准。
 
 ### [Arduino](./engine-sim-lib/README.md#arduino)
 
@@ -777,10 +781,12 @@
 
 - [zhengnianli/EmbedSummary: 精品嵌入式资源汇总](https://github.com/zhengnianli/EmbedSummary)（长时间未更新）
 - [nhivp/Awesome-Embedded: A curated list of awesome embedded programming.](https://github.com/nhivp/Awesome-Embedded)
+- [Arm Keil | CMSIS Packs](https://www.keil.arm.com/packs/)（CMSIS-Pack 分发包）
 - [ESP Component Registry](https://components.espressif.com)（ESP32 组件库）
 - [Arduino Library List - Arduino Libraries](https://www.arduinolibraries.info)（其他厂商芯片在使用时需要移植 [Arduino 内核](./engine-sim-lib/README.md#arduinocore-api)）
 - [mim — MicroPython Package Manager & Directory](https://checkmim.com)（基于 MicroPython 语言）
 - [fffaraz/awesome-cpp: A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.](https://github.com/fffaraz/awesome-cpp)（C/C++ 通用，非嵌入式优化）
+- [colibri / colibri · GitLab](https://gitlab.com/colibri-cern/colibri)（FPGA 的 VHDL 库）
 
 ---
 
