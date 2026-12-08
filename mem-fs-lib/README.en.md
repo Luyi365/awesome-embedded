@@ -134,7 +134,7 @@
 
 ---
 
-### esp_partition
+### esp\_partition
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/espressif/esp-idf)](https://github.com/espressif/esp-idf/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/espressif/esp-idf?path=components/esp_partition)](https://github.com/espressif/esp-idf/commits) | [![GitHub License](https://img.shields.io/github/license/espressif/esp-idf)]()
 
@@ -352,7 +352,7 @@ static int file_opt_read(const char *filename, void *ptr, int size)
 
 #### Key Points
 
-- Introduction: [UTFS a Tar-like File System for Embedded Systems | CLI Systems](https://clisystems.com/article-UTFS-intro);
+- Introduction: [UTFS a Tar-like File System for Embedded Systems | CLI Systems](https://clisystems.com/article-UTFS-intro), [Introducing a lightweight embedded storage solution!](https://mp.weixin.qq.com/s/CD-M59aGurTq35ts0eH3Jg);
 - TAR is short for Tape Archive, an archive format designed for tape drives in the 1970s;
 
 ---

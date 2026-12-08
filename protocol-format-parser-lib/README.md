@@ -84,6 +84,7 @@
 [![GitHub Repo stars](https://img.shields.io/github/stars/nanomsg/nanomsg)](https://github.com/nanomsg/nanomsg/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/nanomsg/nanomsg)](https://github.com/nanomsg/nanomsg/commits) | [![GitHub License](https://img.shields.io/github/license/nanomsg/nanomsg)]()
 
 **链接**：[About Nanomsg](https://nanomsg.org/)  
+**新一代**：[NNG - nanomsg-NG](https://nng.nanomsg.org/)  
 **特征**：是一个“可扩展协议”的套接字库，它提供了几种常见的通信模式。可扩展协议的任务是定义多个应用系统如何通信，从而组成一个大的分布式系统。  
 
 #### 要点
@@ -118,7 +119,7 @@
 
 ## RPC
 
-> 远程调用RPC（Remote Procedure Call）是一种让不同的计算机程序之间像本地调用函数一样通信的方式。例如服务器创建了一个服务，其他客户端通过端口访问服务。参考：[Writing an RPC From Scratch · Caffeinspiration](https://alexanderell.is/posts/rpc-from-scratch/)
+> 远程调用 RPC（Remote Procedure Call）是一种让不同的计算机程序之间像本地调用函数一样通信的方式。例如服务器创建了一个服务，其他客户端通过端口访问服务。参考：[Writing an RPC From Scratch · Caffeinspiration](https://alexanderell.is/posts/rpc-from-scratch/)、[一个专为嵌入式设计的RPC框架](https://mp.weixin.qq.com/s/4UDP_9HgELmAxkgFWoV_Ow)
 
 ### ERPC
 
@@ -133,9 +134,9 @@
 
 ### EmbedXrpc
 
-[![Gitee Repo stars](https://gitee.com/snikeguo/EmbedXrpc/badge/star.svg?theme=gvp)](https://gitee.com/snikeguo/EmbedXrpc/stargazers) | [![Gitee last commit](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/snikeguo/EmbedXrpc&query=$.pushed_at&label=lastcommit)]() | [![Gitee License](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/snikeguo/EmbedXrpc&query=$.license&label=license)]()
+[![GitHub Repo stars](https://img.shields.io/github/stars/snikeguo/EmbedXrpc)](https://github.com/snikeguo/EmbedXrpc/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/snikeguo/EmbedXrpc)](https://github.com/snikeguo/EmbedXrpc/commits) | [![GitHub License](https://img.shields.io/github/license/snikeguo/EmbedXrpc)]()
 
-**链接**：[EmbedXrpc: 这个东西类似于 Google 的 GRPC,但是应用场景是单片机。RPC 远程调用极大的方便了开发，使得不必关注于协议解析，数据的序列化和反序列化等繁琐的工作。可是目前还没有在单片机上实现好用的 RPC 框架，于是我就谋生了做这个 RPC 框架的想法，所用的技术是：C#做 IDL 语言 +csscript+ 自己实现序列化和反序列化 + 代码生成 QQ 群 134161401](https://gitee.com/snikeguo/EmbedXrpc)  
+**链接**：[snikeguo/EmbedXrpc: rpc for embeded mcu](https://github.com/snikeguo/EmbedXrpc)  
 **特征**：通过 RPC 通讯协议，可忽略协议本身进行业务逻辑的实现，附带代码生成工具。  
 
 #### 要点

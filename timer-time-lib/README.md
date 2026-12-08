@@ -64,6 +64,17 @@
 
 ---
 
+### mx\_timlib
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/jin-le-le/mx_timlib)](https://github.com/jin-le-le/mx_timlib/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/jin-le-le/mx_timlib)](https://github.com/jin-le-le/mx_timlib/commits) | [![GitHub License](https://img.shields.io/github/license/jin-le-le/mx_timlib)]()
+
+**链接**：[jin-le-le/mx_timlib: 一款轻量级的嵌入式定时器轮片（timer wheel）组件，适用于裸机（STM32、GD32 等）和 RTOS 环境 A lightweight timer wheel component for embedded systems. Supports bare-metal (STM32, GD32, etc.) and RTOS environments.](https://github.com/jin-le-le/mx_timlib)  
+**特征**：裸机及 RTOS 都适用的轻量定时器组件，支持单次触发、暂停、动态修改周期等功能。  
+
+#### 要点
+
+---
+
 ## 看门狗
 
 ### LwWDG

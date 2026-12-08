@@ -258,6 +258,30 @@
 
 ---
 
+### IonDB
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/iondbproject/iondb)](https://github.com/iondbproject/iondb/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/iondbproject/iondb)](https://github.com/iondbproject/iondb/commits) | [![GitHub License](https://img.shields.io/github/license/iondbproject/iondb)]()
+
+**链接**：[iondbproject/iondb: IonDB, a key-value datastore for resource constrained systems.](https://github.com/iondbproject/iondb)  
+**特征**：用于嵌入式设备的键值存储库，支持重复键和自编写查询条件。  
+
+#### 要点
+
+- 只提供 Arduino（SD 卡）和“桌面 stdio”两种文件系统后端，其他设备需要自行补充文件系统；
+
+---
+
+### EmbedDB
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/ubco-db/EmbedDB)](https://github.com/ubco-db/EmbedDB/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/ubco-db/EmbedDB)](https://github.com/ubco-db/EmbedDB/commits) | [![GitHub License](https://img.shields.io/github/license/ubco-db/EmbedDB)]()
+
+**链接**：[ubco-db/EmbedDB: EmbedDB Embedded Database for IoT and Sensors Supporting Key-Value and Relational Data](https://github.com/ubco-db/EmbedDB)  
+**特征**：针对时间序列优化的关系型数据库，除了键值搜索外，还支持 SQL 查询。  
+
+#### 要点
+
+---
+
 ### Nanopb
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/nanopb/nanopb)](https://github.com/nanopb/nanopb/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/nanopb/nanopb)](https://github.com/nanopb/nanopb/commits) | [![GitHub License](https://img.shields.io/github/license/nanopb/nanopb)]()
@@ -313,6 +337,20 @@
 
 - ~~详细解释可参见：SQLite（MySQL）；~~（待发布）
 - 移植 MCU 需要编写 [VFS](./appendix.md#vfs)；
+
+---
+
+### LittleD
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/graemedouglas/LittleD)](https://github.com/graemedouglas/LittleD/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/graemedouglas/LittleD)](https://github.com/graemedouglas/LittleD/commits) | [![GitHub License](https://img.shields.io/github/license/graemedouglas/LittleD)]()
+
+**链接**：[graemedouglas/LittleD: A relational database for embedded devices and sensors nodes](https://github.com/graemedouglas/LittleD)  
+**特征**：提供了一个 SQL 前端，用于在关系模型下管理数据。  
+
+#### 要点
+
+- 默认提供标准文件接口（stdio、Arduino、Contiki、STM32），若不在原生支持列表则需要自行补充存储接口；
+- 使用介绍：[一个用 C 语言实现的轻量级关系型数据库！](https://mp.weixin.qq.com/s/gfMpPIcGyMr8azgfnx4G-A)
 
 ---
 

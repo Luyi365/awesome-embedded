@@ -64,6 +64,17 @@
 
 ---
 
+### mx\_timlib
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/jin-le-le/mx_timlib)](https://github.com/jin-le-le/mx_timlib/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/jin-le-le/mx_timlib)](https://github.com/jin-le-le/mx_timlib/commits) | [![GitHub License](https://img.shields.io/github/license/jin-le-le/mx_timlib)]()
+
+**Link** - [jin-le-le/mx_timlib: A lightweight timer wheel component for embedded systems. Supports bare-metal (STM32, GD32, etc.) and RTOS environments.](https://github.com/jin-le-le/mx_timlib)  
+**Features** - Lightweight timer component that works on both bare metal and RTOS, supporting one-shot triggering, pausing, changing the period on the fly, and more.  
+
+#### Key Points
+
+---
+
 ## Watchdogs
 
 ### LwWDG

@@ -27,7 +27,7 @@
 
 #### Key Points
 
-- Usage guide: [Embedded Hodgepodge Weekly | Issue 3](https://mp.weixin.qq.com/s/nDTkTw0RH-6pTjJWelrEfg)
+- Introduction: [Embedded Hodgepodge Weekly | Issue 3](https://mp.weixin.qq.com/s/nDTkTw0RH-6pTjJWelrEfg)
 - It uses the `typeof()` operator, so it requires C23 or GNU compiler support. When using an embedded toolchain, change the compiler to GNU;
 
 ---
@@ -90,7 +90,7 @@
 
 #### Key Points
 
-- Usage guide: [An implementation of a ring buffer](https://mp.weixin.qq.com/s/BORniHooGGcoPasFYhY2Xg)
+- Introduction: [An implementation of a ring buffer](https://mp.weixin.qq.com/s/BORniHooGGcoPasFYhY2Xg)
 
 ---
 
@@ -114,7 +114,7 @@
 
 #### Key Points
 
-- Usage guide: [QueueForMcu | Queue module for microcontrollers](https://mp.weixin.qq.com/s/JehE4zq4eKVbRghE5smHcg)
+- Introduction: [QueueForMcu | Queue module for microcontrollers](https://mp.weixin.qq.com/s/JehE4zq4eKVbRghE5smHcg)
 
 ---
 
@@ -138,7 +138,7 @@
 
 #### Key Points
 
-- Usage guide: [A lightweight ring-buffer management library for embedded systems!](https://mp.weixin.qq.com/s/jmgYYWlX-mkhAoL2-MRLFw)
+- Introduction: [A lightweight ring-buffer management library for embedded systems!](https://mp.weixin.qq.com/s/jmgYYWlX-mkhAoL2-MRLFw)
 - The callback function handles the events in `lwrb_evt_type_t`.
 
 ---
@@ -227,7 +227,7 @@
 - Compared with ordinary variable assignment, it currently differs in two main ways:
   - It supports key-value pairing;
   - It constrains parameter ranges and assigns specified values when a value is out of range;
-- Usage guide: [C-language parameter-management code framework - major update](https://mp.weixin.qq.com/s/Q0ROGgkxjDGXyKAxnu-aHQ)
+- Introduction: [C-language parameter-management code framework - major update](https://mp.weixin.qq.com/s/Q0ROGgkxjDGXyKAxnu-aHQ)
 
 ---
 
@@ -255,6 +255,30 @@
 
 - ~~Introduction: FlashDB;~~ (pending release)
 - This library can solve the issue of data at Flash addresses being moved during iterative device upgrades because it uses key-value mapping;
+
+---
+
+### IonDB
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/iondbproject/iondb)](https://github.com/iondbproject/iondb/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/iondbproject/iondb)](https://github.com/iondbproject/iondb/commits) | [![GitHub License](https://img.shields.io/github/license/iondbproject/iondb)]()
+
+**Link** - [iondbproject/iondb: IonDB, a key-value datastore for resource constrained systems.](https://github.com/iondbproject/iondb)  
+**Features** - Key-value storage library for embedded devices, supporting duplicate keys and self-written query conditions.  
+
+#### Key Points
+
+- Only two file-system backends are provided, Arduino (SD card) and "desktop stdio"; other devices need to add their own file system;
+
+---
+
+### EmbedDB
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/ubco-db/EmbedDB)](https://github.com/ubco-db/EmbedDB/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/ubco-db/EmbedDB)](https://github.com/ubco-db/EmbedDB/commits) | [![GitHub License](https://img.shields.io/github/license/ubco-db/EmbedDB)]()
+
+**Link** - [ubco-db/EmbedDB: EmbedDB Embedded Database for IoT and Sensors Supporting Key-Value and Relational Data](https://github.com/ubco-db/EmbedDB)  
+**Features** - Relational database optimized for time series; besides key-value search, it also supports SQL queries.  
+
+#### Key Points
 
 ---
 
@@ -313,6 +337,20 @@
 
 - ~~For a detailed explanation, see: SQLite (MySQL);~~ (pending release)
 - Porting it to an MCU requires writing a [VFS](./appendix.en.md#vfs);
+
+---
+
+### LittleD
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/graemedouglas/LittleD)](https://github.com/graemedouglas/LittleD/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/graemedouglas/LittleD)](https://github.com/graemedouglas/LittleD/commits) | [![GitHub License](https://img.shields.io/github/license/graemedouglas/LittleD)]()
+
+**Link** - [graemedouglas/LittleD: A relational database for embedded devices and sensors nodes](https://github.com/graemedouglas/LittleD)  
+**Features** - Provides a SQL frontend for managing data under the relational model.  
+
+#### Key Points
+
+- Standard file interfaces (stdio, Arduino, Contiki, STM32) are provided by default; if your platform is not on the natively supported list, you need to add your own storage interface;
+- Introduction: [A lightweight relational database written in C!](https://mp.weixin.qq.com/s/gfMpPIcGyMr8azgfnx4G-A)
 
 ---
 

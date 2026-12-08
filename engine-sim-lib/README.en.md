@@ -29,7 +29,7 @@
 
 #### Key Points
 
-- Usage guide: [Embedded Hodgepodge Weekly | Issue 15](https://mp.weixin.qq.com/s/C77TNpvKvj__ExUEXf4MhA)
+- Introduction: [Embedded Hodgepodge Weekly | Issue 15](https://mp.weixin.qq.com/s/C77TNpvKvj__ExUEXf4MhA)
 
 ---
 
@@ -55,7 +55,7 @@
 
 ---
 
-### LW_OOPC
+### LW\_OOPC
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/Akagi201/lw_oopc)](https://github.com/Akagi201/lw_oopc/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Akagi201/lw_oopc)](https://github.com/Akagi201/lw_oopc/commits) | [![GitHub License](https://img.shields.io/github/license/Akagi201/lw_oopc)]()
 
@@ -75,7 +75,7 @@
 
 #### Key Points
 
-- Usage guides:
+- Introduction:
   1. [Hands-on Modularization (2.5) - Gentleman's Agreement](https://mp.weixin.qq.com/s/4-cojkgnghB4TtaeEo63bQ)
   2. [Defensive Programming (X), OOPC Development (check)](https://mp.weixin.qq.com/s/enf5sTF1eWpBf0QjiVLdLw)
 
@@ -197,7 +197,7 @@
 
 #### Key Points
 
-- Usage guide: [X-TRACK/Software/X-Track/ArduinoAPI at main · FASTSHIFT/X-TRACK](https://github.com/FASTSHIFT/X-TRACK/tree/main/Software/X-Track/ArduinoAPI)
+- Introduction: [X-TRACK/Software/X-Track/ArduinoAPI at main · FASTSHIFT/X-TRACK](https://github.com/FASTSHIFT/X-TRACK/tree/main/Software/X-Track/ArduinoAPI)
 
 ---
 
@@ -251,7 +251,7 @@
   **[libswscale](https://ffmpeg.org//libswscale.html)** is a library that performs highly optimized image-scaling and color-space/pixel-format conversion operations.
 
   **[libswresample](https://ffmpeg.org//libswresample.html)** is a library that performs highly optimized audio resampling, rematrixing, and sample-format conversion operations.
-- Usage guide: [ffmpeg-libav-tutorial/README-cn.md at master · leandromoreira/ffmpeg-libav-tutorial](https://github.com/leandromoreira/ffmpeg-libav-tutorial/blob/master/README-cn.md)
+- Introduction: [ffmpeg-libav-tutorial/README-cn.md at master · leandromoreira/ffmpeg-libav-tutorial](https://github.com/leandromoreira/ffmpeg-libav-tutorial/blob/master/README-cn.md)
 
 ---
 

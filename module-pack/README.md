@@ -241,3 +241,16 @@
   - **gio**：用于流式输入输出，文件系统访问与枚举，IPC，网络程序，以及系统集成。
 
 ---
+
+### Pigweed
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/pigweed-project/pigweed)](https://github.com/pigweed-project/pigweed/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/pigweed-project/pigweed)](https://github.com/pigweed-project/pigweed/commits) | [![GitHub License](https://img.shields.io/github/license/pigweed-project/pigweed)]()
+
+**链接**：[Pigweed — Pigweed](https://pigweed.dev)  
+**特征**：用于嵌入式开发的模块化平台，提供类似于厂商的 SDK 包，但消除了各厂的差异化，并预搭建了良好的层次架构，支持 C++、Rust、Python 语言，适合企业级项目。  
+
+#### 要点
+
+- 使用介绍：[谷歌开源的嵌入式模块库集合！](https://mp.weixin.qq.com/s/qJ1alyOb2KtVknLpMOVEgw)
+
+---

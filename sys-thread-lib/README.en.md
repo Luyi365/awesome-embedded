@@ -6,7 +6,7 @@
 > OSs generally fall into two categories: bare-metal systems and RTOSs. Here, however, I divide them into five categories:
 >
 > - [Time-Slice Scheduling Systems](#time-slice-scheduling-systems): timers or polling control task execution;
-> - [Quasi-Real-Time Systems](#quasi-real-time-systems): emphasize hard real-time task stacks but have not yet reached the RTOS level;
+> - [Quasi-Real-Time Systems](#quasi-real-time-systems): include cooperative scheduling and lightweight preemptive scheduling and emphasize real-time behavior, but their kernel functions have not yet reached the RTOS level;
 > - [RTOS](#rtos): provide rich kernel functions and real-time capabilities;
 > - [IoT-RTOS](#iot-rtos): in addition to RTOS characteristics, focus on IoT transmission; most follow the [POSIX](./appendix.en.md#what-is-posix) standard and are compatible with Linux;
 > - [ROS](#ros): robot-specific systems that generally use distributed communication frameworks to help program processes communicate more conveniently. Therefore, they do not control all robot-component modules, but manage each component, which can itself use a different OS.
@@ -46,7 +46,7 @@
 
 - The preceding link has the same content as [cTask](https://gitee.com/const-zpc/cTask); use either one;
 - Unlike [ETP](#etp), it can set task priorities;
-- Usage guide: [Open-source task scheduling code](https://mp.weixin.qq.com/s/7rf_9xq63wi0muo63bqkSw)
+- Introduction: [Open-source task scheduling code](https://mp.weixin.qq.com/s/7rf_9xq63wi0muo63bqkSw)
 
 ---
 
@@ -60,7 +60,7 @@
 #### Key Points
 
 - Module initialization, task loading, and CLI command loading are all performed by registering them to a memory segment.
-- Usage guide: [A practical microcontroller software framework](https://mp.weixin.qq.com/s/hCmV3kJTC_TFXSzuklmUVA)
+- Introduction: [A practical microcontroller software framework](https://mp.weixin.qq.com/s/hCmV3kJTC_TFXSzuklmUVA)
 
 ---
 
@@ -75,7 +75,7 @@
 
 ---
 
-### cola_os
+### cola\_os
 
 [![Gitee Repo stars](https://gitee.com/schuck/cola_os/badge/star.svg?theme=gvp)](https://gitee.com/schuck/cola_os/stargazers) | [![Gitee last commit](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/schuck/cola_os&query=$.pushed_at&label=lastcommit)]() | [![Gitee License](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/schuck/cola_os&query=$.license&label=license)]()
 
@@ -87,7 +87,7 @@
 - The core adds linked lists on top of bare metal to manage processes, decoupling the main loop into multiple independent tasks;
 - Apart from code size, it consumes no other resources, so using this OS does not affect power consumption or performance and is well suited to somewhat complex bare-metal systems;
 - Compiling the `cola_init` component with AC6 produces an error; see: [Problem when using ARM Compiler 6, needs fixing · Issue #I6TF6K · schuck/cola_os - Gitee.com](https://gitee.com/schuck/cola_os/issues/I6TF6K)
-- Usage guide: [Embedded miscellany weekly | Issue 4](https://mp.weixin.qq.com/s/7seVk1q5SOa3Lq_yU3_XOQ)
+- Introduction: [Embedded miscellany weekly | Issue 4](https://mp.weixin.qq.com/s/7seVk1q5SOa3Lq_yU3_XOQ)
 
 ---
 
@@ -101,7 +101,7 @@
 #### Key Points
 
 - It contains many small functions and is clearly decoupled, so they can be ported one by one as needed.
-- Usage guide: [A small foreground-background system for MCUs](https://mp.weixin.qq.com/s/Qlir_JqmOJtdNkuAeygoQQ)
+- Introduction: [A small foreground-background system for MCUs](https://mp.weixin.qq.com/s/Qlir_JqmOJtdNkuAeygoQQ)
 
 ---
 
@@ -127,7 +127,7 @@
 
 - Because it uses a shelf structure, this OS aims to provide convenient, replaceable, verifiable, and storable code structures for bare-metal MCUs. It is therefore well suited to project development at small and medium-sized companies.
 - Because it has terminal configuration capabilities, new code must be written strictly according to the rules provided by this OS.
-- Usage guide: [A framework for managing functional modules and peripheral drivers](https://mp.weixin.qq.com/s/3yeVTiNWkLj1yevq3lSb9Q)
+- Introduction: [A framework for managing functional modules and peripheral drivers](https://mp.weixin.qq.com/s/3yeVTiNWkLj1yevq3lSb9Q)
 
 ---
 
@@ -142,7 +142,7 @@
 
 #### Key Points
 
-- Usage guide: [Query-based cooperative multitasking system](https://mp.weixin.qq.com/s/qouyA6IApyktT9XxSFTuYA)
+- Introduction: [Query-based cooperative multitasking system](https://mp.weixin.qq.com/s/qouyA6IApyktT9XxSFTuYA)
 
 ---
 
@@ -166,7 +166,7 @@
 
 #### Key Points
 
-- Usage guide: [A powerful cooperative multitasking library](https://mp.weixin.qq.com/s/lhapcjI4JVzqI-VL3lnasg)
+- Introduction: [A powerful cooperative multitasking library](https://mp.weixin.qq.com/s/lhapcjI4JVzqI-VL3lnasg)
 
 ---
 
@@ -238,7 +238,7 @@
 
 #### Key Points
 
-- Usage guide: [A concise and easy-to-use embedded operating system kernel](https://mp.weixin.qq.com/s/uAMewkX7Ax_w3aQi7KUKhg)
+- Introduction: [A concise and easy-to-use embedded operating system kernel](https://mp.weixin.qq.com/s/uAMewkX7Ax_w3aQi7KUKhg)
 
 ---
 
@@ -340,7 +340,7 @@
 [![GitHub Repo stars](https://img.shields.io/github/stars/zephyrproject-rtos/zephyr)](https://github.com/zephyrproject-rtos/zephyr/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/zephyrproject-rtos/zephyr)](https://github.com/zephyrproject-rtos/zephyr/commits) | [![GitHub License](https://img.shields.io/github/license/zephyrproject-rtos/zephyr)]()
 
 **Link** - [The Zephyr Project – A proven RTOS ecosystem, by developers, for developers.](https://zephyrproject.org/)  
-**Features** - An RTOS maintained by the Linux Foundation, well suited to learning Linux development philosophy.  
+**Features** - A modern RTOS maintained by the Linux Foundation and currently the most popular embedded system, incorporating many of Linux's development ideas.  
 
 #### Key Points
 
@@ -393,7 +393,7 @@
 
 #### Key Points
 
-- Usage guide: [A seriously underrated embedded-system microkernel!](https://mp.weixin.qq.com/s/M0v1vEp63zeqJE0wrGFU-g?color_scheme=light)
+- Introduction: [A seriously underrated embedded-system microkernel!](https://mp.weixin.qq.com/s/M0v1vEp63zeqJE0wrGFU-g?color_scheme=light)
 
 ---
 

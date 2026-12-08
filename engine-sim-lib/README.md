@@ -55,7 +55,7 @@
 
 ---
 
-### LW_OOPC
+### LW\_OOPC
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/Akagi201/lw_oopc)](https://github.com/Akagi201/lw_oopc/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Akagi201/lw_oopc)](https://github.com/Akagi201/lw_oopc/commits) | [![GitHub License](https://img.shields.io/github/license/Akagi201/lw_oopc)]()
 

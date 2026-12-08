@@ -122,7 +122,7 @@
 
 #### Key Points
 
-- Usage guide: [Generate generic flash drivers using MDK FLM files - CSDN Blog](https://blog.csdn.net/sinat_31039061/article/details/128350295)
+- Introduction: [Generate generic flash drivers using MDK FLM files - CSDN Blog](https://blog.csdn.net/sinat_31039061/article/details/128350295)
 
 ---
 

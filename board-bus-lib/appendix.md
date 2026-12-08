@@ -1,6 +1,6 @@
 ## MVC 模式
 
-参考：
+参考：  
 [嵌入式软件设计之美-以实际项目应用 MVC 框架与状态模式(上)](https://mp.weixin.qq.com/s/YPkJLZdZjgBG1S92qAi-xQ)  
 [嵌入式软件设计之美-以实际项目应用 MVC 框架与状态模式(下)](https://mp.weixin.qq.com/s/UFKLqartZyLvDGKHy3zzrA)  
 

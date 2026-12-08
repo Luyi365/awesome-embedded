@@ -6,7 +6,7 @@
 
 <!--lint disable awesome-list-item double-link-->
 
-> 一个精心整理的嵌入式开源代码库集合，并按照功能进行了细致的分类，涵盖了💥**绝大部分** 的开发场景！
+> 一个精心整理的嵌入式开源代码库集合，并按照功能进行了细致的分类，涵盖了💥**绝大部分** 的开发场景！  
 > 与大多数 awesome 库不同的是：除了对相关代码库进行收集整理，还对部分库的**使用要点**进行了记录📝。
 
 一个好的开源项目是社区共同努力的结果🤗，如果下面有你感兴趣的部分，十分欢迎大家通过 [Issues](https://github.com/Luyi365/Awesome-Embedded/issues) 进行留言：
@@ -91,6 +91,7 @@
 - [SmartTimer](./timer-time-lib/README.md#smarttimer)：裸机下十分好用的定时器调度器，除了基本轮询回调外，还可以设置轮询次数。
 - [microseconds](./timer-time-lib/README.md#microseconds)：微秒级别定时器库，有阻塞和非阻塞延迟。主要用于抽象同一个芯片上的不同时钟，使切换底层定时器时可以更便捷。
 - [perf_counter](./timer-time-lib/README.md#perf_counter)：基于 Cortex-M 内核的 SysTick，不仅拥有基本的定时器功能，还具有代码段的周期测量、定时服务等功能，可作为普通时钟的功能扩展。
+- [mx_timlib](./timer-time-lib/README.md#mx_timlib)：裸机及 RTOS 都适用的轻量定时器组件，支持单次触发、暂停、动态修改周期等功能。
 
 ### [看门狗](./timer-time-lib/README.md#看门狗)
 
@@ -205,10 +206,13 @@
 - [cotParam](./data-struct-process-lib/README.md#cotparam)：采用表驱动方式进行参数管理，包括缺省值、最小值和最大值等。
 - [EasyFlash](./data-struct-process-lib/README.md#easyflash)：Key-Value 型简易数据库，提供变量的 KV 配对，可 IAP 数据修改（可用于升级），log 存储等功能。
 - [FlashDB](./data-struct-process-lib/README.md#flashdb)：提供 KV 和 TS 两种数据库，比起 EasyFlash 更专注于数据库本身，而不提供过多的额外功能。
+- [IonDB](./data-struct-process-lib/README.md#iondb)：用于嵌入式设备的键值存储库，支持重复键和自编写查询条件。
+- [EmbedDB](./data-struct-process-lib/README.md#embeddb)：针对时间序列优化的关系型数据库，除了键值搜索外，还支持 SQL 查询。
 - [Nanopb](./data-struct-process-lib/README.md#nanopb)：轻量的、支持 C 语言的 Protobuf，Protobuf 是 Google 公司开发的一种数据格式。可用于数据存储、通信协议等方面，且不依赖于语言和平台，也就是说可以在不同设备、语言端进行数据通讯。
 - [ITTIA DB](./data-struct-process-lib/README.md#ittia-db)：功能强大的实时嵌入式数据库，主要用于嵌入式系统和物联网设备，用于在设备上本地监控，存储和分析时间序列数据，需要商业许可。
 - [linq4c](./data-struct-process-lib/README.md#linq4c)：在 C 语言里实现了 C# 的 linq 方法。
 - [SQLite](./data-struct-process-lib/README.md#sqlite)：业界用的最多的嵌入式标准的数据库，使用 SQL 语法，可使用磁盘文件。
+- [LittleD](./data-struct-process-lib/README.md#littled)：提供了一个 SQL 前端，用于在关系模型下管理数据。
 
 ### [压缩库](./data-struct-process-lib/README.md#压缩库)
 
@@ -365,6 +369,7 @@
 - [letter shell](./log-term-lib/README.md#letter-shell)：功能强大的嵌入式命令行交互库，几乎提供 shell 拥有的所有功能，且能通过函数地址直接执行函数。
 - [Xradio_console](./log-term-lib/README.md#xradio_console)：从全志科技 xr806 芯片里提取的控制台库，命令采用分层结构，适合有多命令的时候，基于 RTOS。
 - [easyShell](./log-term-lib/README.md#easyshell)：简单易用的单片机 shell，支持 tab 补全。
+- [esh](./log-term-lib/README.md#esh)：将串口做成 shell 的库，支持 C/C++/汇编语言，用户命令可在编译期登记。
 
 ---
 
@@ -484,6 +489,7 @@
 - [YAMI4](./kernel-framework-lib/README.md#yami4)：专为分布式系统设计的消息传递库，特别关注控制和监控系统。
 - [ZeroMQ](./kernel-framework-lib/README.md#zeromq)：一个高性能异步消息传递库，旨在用于分布式或并发应用程序。
 - [CDIPC](./kernel-framework-lib/README.md#cdipc)：一种进程间通信（IPC）机制和库，适合在实时系统中协调感知、控制驱动程序和算法。
+- [embedmq](./kernel-framework-lib/README.md#embedmq)：适用于 Linux、RTOS、裸机的线程间消息分发库，用来处理线程层级的消息投递。
 
 ### [管道](./kernel-framework-lib/README.md#管道)
 
@@ -613,7 +619,7 @@
 - [NuttX](./sys-thread-lib/README.md#nuttx)：强调标准兼容和小型封装的操作系统，遵循 POSIX 标准和 ANSI 标准。
 - [embOS](./sys-thread-lib/README.md#embos)：SEGGER 公司的 RTOS，可免费用于非商业用途。
 - [Azure RTOS](./sys-thread-lib/README.md#azure-rtos)：微软公司的 RTOS，具有丰富的组件。
-- [Zephyr](./sys-thread-lib/README.md#zephyr)：Linux 基金会维护的一个 RTOS，很适合学习 Linux 的开发思想。
+- [Zephyr](./sys-thread-lib/README.md#zephyr)：由 Linux 基金会维护的现代化 RTOS，是目前最流行的嵌入式系统，包含了很多 Linux 的开发思想。
 - [At-RTOS](./sys-thread-lib/README.md#at-rtos)：一个用户友好的嵌入式控制器实时操作系统，仅提供基本的内核功能。
 - [Embox](./sys-thread-lib/README.md#embox)：多任务操作系统，其特点是支持使用 Linux 开源组件而不使用 Linux 系统，该开源系统旨在任何地方都能够使用 Linux 软件。
 - [YiYiYa OS](./sys-thread-lib/README.md#yiyiya-os)：功能全面的 OS 系统，架构从上而下分层设计，几乎可以将其视为简易版的安卓系统，适合手机那种类型的产品。
@@ -674,6 +680,7 @@
 - [Generic_MCU_Software_Infrastructure](./module-pack/README.md#generic_mcu_software_infrastructure)：提供必要的软件基础设施、服务、宏来支持一些高级的抽象概念和范式。
 - [appkit](./module-pack/README.md#appkit)：基于 C++ 的 Linux 应用开发库，包括开发中常用的模块功能（线程管理、定时器、文件 IO、串口通信等）。
 - [GLib](./module-pack/README.md#glib)：GTK 项目下的核心库，提供非常多的功能，包括数据结构、类型转换、字符串工具、文件操作、主循环抽象等。
+- [Pigweed](./module-pack/README.md#pigweed)：用于嵌入式开发的模块化平台，提供类似于厂商的 SDK 包，但消除了各厂的差异化，并预搭建了良好的层次架构，支持 C++、Rust、Python 语言，适合企业级项目。
 
 ---
 
@@ -770,7 +777,7 @@
 
 ### 库分类细则
 
-由于开源库是多种多样的，有些同样功能的代码用在不同地方就有了不同名字，而有些库里包含了多个子功能，每个子功能都能作为一个领域进行划分，因此开源代码库分类就变得不太容易。
+由于开源库是多种多样的，有些同样功能的代码用在不同地方就有了不同名字，而有些库里包含了多个子功能，每个子功能都能作为一个领域进行划分，因此开源代码库分类就变得不太容易。  
 鉴于其特性，我将开源库分为三类：单功能，集功能和其他。
 
 - [单功能](#单功能)：针对单一功能或单一领域的开源代码库，分类原则是按照 `领域-功能` 进行划分；

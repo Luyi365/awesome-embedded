@@ -6,7 +6,7 @@
 > OS 一般分为两种，即裸机和 RTOS，但这里我分为五类：
 >
 > - [时间片调度系统](#时间片调度系统)：定时器或轮询控制任务运转；
-> - [类实时系统](#类实时系统)：强调任务栈的硬实时性，但还没上升到 RTOS 级别；
+> - [类实时系统](#类实时系统)：包括协作式调度和轻量抢占式调度，强调实时性，但内核功能还没上升到 RTOS 级别；
 > - [RTOS](#rtos)：有丰富的内核功能以及实时性；
 > - [IoT-RTOS](#iot-rtos)：除了拥有 RTOS 特点外，注重物联网传输，基本都遵循 [POSIX](./appendix.md#什么是-posix) 标准，与 Linux 兼容；
 > - [ROS](#ros)：机器人专用系统，一般采用分布式的通信框架，帮助程序进程之间更方便地通信，所以它并不是管控机器人所有部件的模组的，而是管理每个部件，部件自身可以用不同的 OS。
@@ -75,7 +75,7 @@
 
 ---
 
-### cola_os
+### cola\_os
 
 [![Gitee Repo stars](https://gitee.com/schuck/cola_os/badge/star.svg?theme=gvp)](https://gitee.com/schuck/cola_os/stargazers) | [![Gitee last commit](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/schuck/cola_os&query=$.pushed_at&label=lastcommit)]() | [![Gitee License](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/schuck/cola_os&query=$.license&label=license)]()
 
@@ -340,7 +340,7 @@
 [![GitHub Repo stars](https://img.shields.io/github/stars/zephyrproject-rtos/zephyr)](https://github.com/zephyrproject-rtos/zephyr/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/zephyrproject-rtos/zephyr)](https://github.com/zephyrproject-rtos/zephyr/commits) | [![GitHub License](https://img.shields.io/github/license/zephyrproject-rtos/zephyr)]()
 
 **链接**：[The Zephyr Project – A proven RTOS ecosystem, by developers, for developers.](https://zephyrproject.org/)  
-**特征**：Linux 基金会维护的一个 RTOS，很适合学习 Linux 的开发思想。  
+**特征**：由 Linux 基金会维护的现代化 RTOS，是目前最流行的嵌入式系统，包含了很多 Linux 的开发思想。  
 
 #### 要点
 

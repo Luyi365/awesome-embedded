@@ -158,6 +158,6 @@
 
 #### Key Points
 
-- Usage guide: [A lightweight embedded C unit-test fake-function library! Put your AI employees to work with it](https://mp.weixin.qq.com/s/8Zvo_FRsNLJhzSP7RotuRA)
+- Introduction: [A lightweight embedded C unit-test fake-function library! Put your AI employees to work with it](https://mp.weixin.qq.com/s/8Zvo_FRsNLJhzSP7RotuRA)
 
 ---

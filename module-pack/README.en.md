@@ -241,3 +241,16 @@
   - **gio**: for stream I/O, file-system access and enumeration, IPC, network programs, and system integration.
 
 ---
+
+### Pigweed
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/pigweed-project/pigweed)](https://github.com/pigweed-project/pigweed/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/pigweed-project/pigweed)](https://github.com/pigweed-project/pigweed/commits) | [![GitHub License](https://img.shields.io/github/license/pigweed-project/pigweed)]()
+
+**Link** - [Pigweed — Pigweed](https://pigweed.dev)  
+**Features** - A modular platform for embedded development that offers something like a vendor SDK package, but smooths out the differences between vendors and comes with a well-layered architecture already built in; it supports C++, Rust, and Python and suits enterprise-level projects.  
+
+#### Key Points
+
+- Introduction: [A collection of embedded module libraries open-sourced by Google!](https://mp.weixin.qq.com/s/qJ1alyOb2KtVknLpMOVEgw)
+
+---

@@ -8,9 +8,9 @@ POSIX is an abbreviation of Portable Operating System Interface of UNIX. Issued 
 
 ## What Is MMU
 
-References:
-[Reading Notes on "Computer Systems: A Programmer's Perspective" — Chapter 9, Virtual Memory - Zhihu (zhihu.com)](https://zhuanlan.zhihu.com/p/91172524)
-[MMU Principles - Zhihu (zhihu.com)](https://zhuanlan.zhihu.com/p/354142930)
+References:  
+[Reading Notes on "Computer Systems: A Programmer's Perspective" — Chapter 9, Virtual Memory - Zhihu (zhihu.com)](https://zhuanlan.zhihu.com/p/91172524)  
+[MMU Principles - Zhihu (zhihu.com)](https://zhuanlan.zhihu.com/p/354142930)  
 [What is an MMU? Why use an MMU?_Hutuutu's Blog-CSDN Blog](https://blog.csdn.net/KUNPLAYBOY/article/details/121157550)
 
 MMU is an abbreviation of memory management unit. It is an indispensable part of many modern CPU architectures. Its main functions include virtual-to-physical address translation, access permission control, memory management, and address-space isolation between processes.  

@@ -203,3 +203,16 @@
 #### 要点
 
 ---
+
+### esh
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/google/esh)](https://github.com/google/esh/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/google/esh)](https://github.com/google/esh/commits) | [![GitHub License](https://img.shields.io/github/license/google/esh)]()
+
+**链接**：[google/esh: UART based embedded shell for embedded systems. Intended to be used for learning, experimenting and diagnostics.](https://github.com/google/esh)  
+**特征**：将串口做成 shell 的库，支持 C/C++/汇编语言，用户命令可在编译期登记。  
+
+#### 要点
+
+- 使用介绍：[谷歌开源轻量级嵌入式 Shell esh](https://mp.weixin.qq.com/s/0mgrsopAJSYN0HHVIaFUyw)
+
+---

@@ -6,7 +6,7 @@
 
 <!--lint disable awesome-list-item double-link-->
 
-> A carefully curated collection of open-source embedded code libraries, classified in detail by function and covering 💥 **most** development scenarios.
+> A carefully curated collection of open-source embedded code libraries, classified in detail by function and covering 💥 **most** development scenarios.  
 > Unlike most Awesome lists, it collects relevant repositories and records **key usage notes** for selected libraries. 📝
 
 A good open-source project is the result of community effort. If anything below interests you, please leave a comment through [Issues](https://github.com/Luyi365/Awesome-Embedded/issues):
@@ -91,6 +91,7 @@ A good open-source project is the result of community effort. If anything below 
 - [SmartTimer](./timer-time-lib/README.en.md#smarttimer) - A very practical timer scheduler for bare-metal systems. Besides basic polling callbacks, it can also set the number of polling iterations.
 - [microseconds](./timer-time-lib/README.en.md#microseconds) - Microsecond-level timer library with blocking and non-blocking delays. It mainly abstracts the different clocks on the same chip, making it easier to switch the underlying timer.
 - [perf_counter](./timer-time-lib/README.en.md#perf_counter) - Based on the Cortex-M SysTick, it provides not only basic timer functions but also code-section cycle measurement and timing services, so it can serve as a functional extension of an ordinary clock.
+- [mx_timlib](./timer-time-lib/README.en.md#mx_timlib) - Lightweight timer component that works on both bare metal and RTOS, supporting one-shot triggering, pausing, changing the period on the fly, and more.
 
 ### [Watchdogs](./timer-time-lib/README.en.md#watchdogs)
 
@@ -205,10 +206,13 @@ A good open-source project is the result of community effort. If anything below 
 - [cotParam](./data-struct-process-lib/README.en.md#cotparam) - Manages parameters in a table-driven manner, including default, minimum, and maximum values.
 - [EasyFlash](./data-struct-process-lib/README.en.md#easyflash) - A simple Key-Value database that provides variable KV pairing, IAP data modification (for upgrades), log storage, and other functions.
 - [FlashDB](./data-struct-process-lib/README.en.md#flashdb) - Provides both KV and TS databases; compared with EasyFlash, it focuses more on the database itself and provides fewer extra features.
+- [IonDB](./data-struct-process-lib/README.en.md#iondb) - Key-value storage library for embedded devices, supporting duplicate keys and self-written query conditions.
+- [EmbedDB](./data-struct-process-lib/README.en.md#embeddb) - Relational database optimized for time series; besides key-value search, it also supports SQL queries.
 - [Nanopb](./data-struct-process-lib/README.en.md#nanopb) - Lightweight Protobuf implementation supporting C. Protobuf is a data format developed by Google. It can be used for data storage and communication protocols and is independent of language and platform, allowing data communication across different devices and languages.
 - [ITTIA DB](./data-struct-process-lib/README.en.md#ittia-db) - A powerful real-time embedded database mainly for embedded systems and IoT devices, used for on-device monitoring, storage, and analysis of time-series data; it requires a commercial license.
 - [linq4c](./data-struct-process-lib/README.en.md#linq4c) - Implements C# LINQ methods in C.
 - [SQLite](./data-struct-process-lib/README.en.md#sqlite) - The most widely used industry-standard embedded database, using SQL syntax and disk files.
+- [LittleD](./data-struct-process-lib/README.en.md#littled) - Provides a SQL frontend for managing data under the relational model.
 
 ### [Compression Libraries](./data-struct-process-lib/README.en.md#compression-libraries)
 
@@ -365,6 +369,7 @@ A good open-source project is the result of community effort. If anything below 
 - [letter shell](./log-term-lib/README.en.md#letter-shell) - A powerful embedded command-line interaction library providing nearly all shell functions and allowing functions to be executed directly through function addresses.
 - [Xradio_console](./log-term-lib/README.en.md#xradio_console) - Console library extracted from Allwinner's XR806 chip. Its commands use a hierarchical structure, making it suitable when there are many commands; it is based on RTOS.
 - [easyShell](./log-term-lib/README.en.md#easyshell) - Simple and easy-to-use microcontroller shell that supports Tab completion.
+- [esh](./log-term-lib/README.en.md#esh) - A library that turns a serial port into a shell, supporting C/C++/assembly; user commands can be registered at compile time.
 
 ---
 
@@ -484,6 +489,7 @@ A good open-source project is the result of community effort. If anything below 
 - [YAMI4](./kernel-framework-lib/README.en.md#yami4) - Messaging library designed for distributed systems, with particular attention to control and monitoring systems.
 - [ZeroMQ](./kernel-framework-lib/README.en.md#zeromq) - A high-performance asynchronous messaging library intended for distributed or concurrent applications.
 - [CDIPC](./kernel-framework-lib/README.en.md#cdipc) - An inter-process communication (IPC) mechanism and library suitable for coordinating perception, control drivers, and algorithms in real-time systems.
+- [embedmq](./kernel-framework-lib/README.en.md#embedmq) - Inter-thread message dispatch library for Linux, RTOS, and bare metal, used to handle thread-level message delivery.
 
 ### [Pipes](./kernel-framework-lib/README.en.md#pipes)
 
@@ -613,7 +619,7 @@ A good open-source project is the result of community effort. If anything below 
 - [NuttX](./sys-thread-lib/README.en.md#nuttx) - Operating system emphasizing standard compatibility and compact packaging that follows the POSIX standard and ANSI standards.
 - [embOS](./sys-thread-lib/README.en.md#embos) - SEGGER's RTOS, free for non-commercial use.
 - [Azure RTOS](./sys-thread-lib/README.en.md#azure-rtos) - Microsoft's RTOS, with a rich set of components.
-- [Zephyr](./sys-thread-lib/README.en.md#zephyr) - An RTOS maintained by the Linux Foundation, well suited to learning Linux development philosophy.
+- [Zephyr](./sys-thread-lib/README.en.md#zephyr) - A modern RTOS maintained by the Linux Foundation and currently the most popular embedded system, incorporating many of Linux's development ideas.
 - [At-RTOS](./sys-thread-lib/README.en.md#at-rtos) - A user-friendly real-time operating system for embedded controllers, providing only basic kernel functions.
 - [Embox](./sys-thread-lib/README.en.md#embox) - Multitasking operating system characterized by supporting Linux open-source components without using Linux itself. This open-source system aims to make Linux software usable everywhere.
 - [YiYiYa OS](./sys-thread-lib/README.en.md#yiyiya-os) - Full-featured OS with an architecture designed in layers from top to bottom. It can almost be regarded as a simplified Android system, suitable for phone-like products.
@@ -674,6 +680,7 @@ A good open-source project is the result of community effort. If anything below 
 - [Generic_MCU_Software_Infrastructure](./module-pack/README.en.md#generic_mcu_software_infrastructure) - Provides the necessary software infrastructure, services, and macros for high-level abstract concepts and paradigms.
 - [appkit](./module-pack/README.en.md#appkit) - C++ library for Linux application development, including common modules such as thread management, timers, file I/O, and serial communication.
 - [GLib](./module-pack/README.en.md#glib) - The core GTK library, offering many functions including data structures, type conversion, string utilities, file operations, and main-loop abstraction.
+- [Pigweed](./module-pack/README.en.md#pigweed) - A modular platform for embedded development that offers something like a vendor SDK package, but smooths out the differences between vendors and comes with a well-layered architecture already built in; it supports C++, Rust, and Python and suits enterprise-level projects.
 
 ---
 
@@ -770,7 +777,7 @@ A good open-source project is the result of community effort. If anything below 
 
 ### Library Classification Details
 
-Open-source libraries are diverse. Similar functions may have different names in different contexts, while a single library may contain multiple subfunctions that could each form a separate category. This makes classification difficult.
+Open-source libraries are diverse. Similar functions may have different names in different contexts, while a single library may contain multiple subfunctions that could each form a separate category. This makes classification difficult.  
 For this reason, the collection is divided into three types: single-purpose, integrated-purpose, and other.
 
 - [Single-purpose](#single-purpose) - Open-source libraries for a single function or domain, organized as `domain-function`;

@@ -84,6 +84,7 @@
 [![GitHub Repo stars](https://img.shields.io/github/stars/nanomsg/nanomsg)](https://github.com/nanomsg/nanomsg/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/nanomsg/nanomsg)](https://github.com/nanomsg/nanomsg/commits) | [![GitHub License](https://img.shields.io/github/license/nanomsg/nanomsg)]()
 
 **Link** - [About Nanomsg](https://nanomsg.org/)  
+**Next Generation** - [NNG - nanomsg-NG](https://nng.nanomsg.org/)  
 **Features** - A socket library for "scalability protocols" that provides several common communication patterns. Scalability protocols define how multiple application systems communicate to form a large distributed system.  
 
 #### Key Points
@@ -118,7 +119,7 @@
 
 ## RPC
 
-> RPC (Remote Procedure Call) is a way for programs on different computers to communicate as though they were calling local functions. For example, a server creates a service that other clients access through a port. Reference: [Writing an RPC From Scratch · Caffeinspiration](https://alexanderell.is/posts/rpc-from-scratch/)
+> RPC (Remote Procedure Call) is a way for programs on different computers to communicate as though they were calling local functions. For example, a server creates a service that other clients access through a port. Reference: [Writing an RPC From Scratch · Caffeinspiration](https://alexanderell.is/posts/rpc-from-scratch/), [An RPC framework designed for embedded systems](https://mp.weixin.qq.com/s/4UDP_9HgELmAxkgFWoV_Ow)
 
 ### ERPC
 
@@ -133,9 +134,9 @@
 
 ### EmbedXrpc
 
-[![Gitee Repo stars](https://gitee.com/snikeguo/EmbedXrpc/badge/star.svg?theme=gvp)](https://gitee.com/snikeguo/EmbedXrpc/stargazers) | [![Gitee last commit](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/snikeguo/EmbedXrpc&query=$.pushed_at&label=lastcommit)]() | [![Gitee License](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/snikeguo/EmbedXrpc&query=$.license&label=license)]()
+[![GitHub Repo stars](https://img.shields.io/github/stars/snikeguo/EmbedXrpc)](https://github.com/snikeguo/EmbedXrpc/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/snikeguo/EmbedXrpc)](https://github.com/snikeguo/EmbedXrpc/commits) | [![GitHub License](https://img.shields.io/github/license/snikeguo/EmbedXrpc)]()
 
-**Link** - [EmbedXrpc: This is similar to Google's GRPC, but its application scenario is microcontrollers. RPC greatly simplifies development by removing the need to focus on protocol parsing and data serialization and deserialization. There has not yet been a practical RPC framework for microcontrollers, so the author decided to create one using C# for the IDL language, csscript, custom serialization and deserialization, and code generation. QQ group 134161401](https://gitee.com/snikeguo/EmbedXrpc)  
+**Link** - [snikeguo/EmbedXrpc: rpc for embeded mcu](https://github.com/snikeguo/EmbedXrpc)  
 **Features** - RPC communication protocol that enables business logic without focusing on the protocol itself and includes a code-generation tool.  
 
 #### Key Points
@@ -363,7 +364,7 @@
 
 #### Key Points
 
-- Usage guide: [Thread - ESP32 - ESP-IDF Programming Guide latest documentation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_openthread.html);
+- Introduction: [Thread - ESP32 - ESP-IDF Programming Guide latest documentation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/network/esp_openthread.html);
 - ESP wrapper layer: [esp-idf/components/openthread at be06a6f5ffe36f9554cfc91fe2036e0fc85fea60 · espressif/esp-idf](https://github.com/espressif/esp-idf/tree/be06a6f5ffe36f9554cfc91fe2036e0fc85fea60/components/openthread);
 
 ---

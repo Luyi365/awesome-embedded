@@ -1,6 +1,6 @@
 ## MVC Pattern
 
-References:
+References:  
 [The beauty of embedded software design: applying the MVC framework and state pattern in real projects (Part 1)](https://mp.weixin.qq.com/s/YPkJLZdZjgBG1S92qAi-xQ)  
 [The beauty of embedded software design: applying the MVC framework and state pattern in real projects (Part 2)](https://mp.weixin.qq.com/s/UFKLqartZyLvDGKHy3zzrA)  
 

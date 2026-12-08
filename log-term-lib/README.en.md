@@ -203,3 +203,16 @@
 #### Key Points
 
 ---
+
+### esh
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/google/esh)](https://github.com/google/esh/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/google/esh)](https://github.com/google/esh/commits) | [![GitHub License](https://img.shields.io/github/license/google/esh)]()
+
+**Link** - [google/esh: UART based embedded shell for embedded systems. Intended to be used for learning, experimenting and diagnostics.](https://github.com/google/esh)  
+**Features** - A library that turns a serial port into a shell, supporting C/C++/assembly; user commands can be registered at compile time.  
+
+#### Key Points
+
+- Introduction: [Google's open-source lightweight embedded shell: esh](https://mp.weixin.qq.com/s/0mgrsopAJSYN0HHVIaFUyw)
+
+---

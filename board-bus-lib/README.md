@@ -85,7 +85,7 @@
 
 ## I2C
 
-### i2c_scanner
+### i2c\_scanner
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/Luyi365/i2c_scanner)](https://github.com/Luyi365/i2c_scanner/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Luyi365/i2c_scanner)](https://github.com/Luyi365/i2c_scanner/commits) | [![GitHub License](https://img.shields.io/github/license/Luyi365/i2c_scanner)]()
 
@@ -146,7 +146,7 @@
 
 ## 板间通信
 
-### uart_stream
+### uart\_stream
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/Luyi365/uart_stream)](https://github.com/Luyi365/uart_stream/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Luyi365/uart_stream)](https://github.com/Luyi365/uart_stream/commits) | [![GitHub License](https://img.shields.io/github/license/Luyi365/uart_stream)]()
 

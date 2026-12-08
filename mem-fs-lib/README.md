@@ -134,7 +134,7 @@
 
 ---
 
-### esp_partition
+### esp\_partition
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/espressif/esp-idf)](https://github.com/espressif/esp-idf/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/espressif/esp-idf?path=components/esp_partition)](https://github.com/espressif/esp-idf/commits) | [![GitHub License](https://img.shields.io/github/license/espressif/esp-idf)]()
 
@@ -352,7 +352,7 @@ static int file_opt_read(const char *filename, void *ptr, int size)
 
 #### 要点
 
-- 使用介绍：[UTFS a Tar-like File System for Embedded Systems | CLI Systems](https://clisystems.com/article-UTFS-intro)；
+- 使用介绍：[UTFS a Tar-like File System for Embedded Systems | CLI Systems](https://clisystems.com/article-UTFS-intro)、[介绍一个轻量化的嵌入式存储方案！](https://mp.weixin.qq.com/s/CD-M59aGurTq35ts0eH3Jg)；
 - TAR 是（Tape Archive）的缩写，为 1970 年代磁带机设计的归档格式；
 
 ---

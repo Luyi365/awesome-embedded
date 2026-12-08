@@ -85,6 +85,17 @@
 
 ---
 
+### embedmq
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/w4ysonch/embedmq)](https://github.com/w4ysonch/embedmq/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/w4ysonch/embedmq)](https://github.com/w4ysonch/embedmq/commits) | [![GitHub License](https://img.shields.io/github/license/w4ysonch/embedmq)]()
+
+**链接**：[w4ysonch/embedmq: A minimalist, zero-dependency inter-thread messaging API for ANY embedded project | 极简、零依赖，适用于任何嵌入式项目的跨线程通信 API](https://github.com/w4ysonch/embedmq)  
+**特征**：适用于 Linux、RTOS、裸机的线程间消息分发库，用来处理线程层级的消息投递。  
+
+#### 要点
+
+---
+
 ## 管道
 
 ### readerwriterqueue
@@ -139,7 +150,7 @@
 
 ---
 
-### platform_dev
+### platform\_dev
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/Luyi365/platform_dev)](https://github.com/Luyi365/platform_dev/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Luyi365/platform_dev)](https://github.com/Luyi365/platform_dev/commits) | [![GitHub License](https://img.shields.io/github/license/Luyi365/platform_dev)]()
 
@@ -220,7 +231,7 @@
 
 ## 动态加载
 
-### dynamic_loader
+### dynamic\_loader
 
 [![Gitee Repo stars](https://gitee.com/wzh1845462801/dynamic_loader/badge/star.svg?theme=gvp)](https://gitee.com/wzh1845462801/dynamic_loader/stargazers) | [![Gitee last commit](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/wzh1845462801/dynamic_loader&query=$.pushed_at&label=lastcommit)]() | [![Gitee License](https://img.shields.io/badge/dynamic/json?url=https://gitee.com/api/v5/repos/wzh1845462801/dynamic_loader&query=$.license&label=license)]()
 
