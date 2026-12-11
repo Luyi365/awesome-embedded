@@ -40,6 +40,29 @@
 
 ---
 
+### mini-httpd
+
+[![License: GPL v3](https://img.shields.io/badge/license-GPL%20v3-orange.svg)](https://opensource.org/licenses/GPL-3.0)
+
+**链接**：[mini-httpd - 摘要 \[Savannah\]](https://savannah.nongnu.org/projects/mini-httpd)  
+**特征**：超轻量服务器，支持 CGI、SSI、HTTPS 等功能。  
+
+#### 要点
+
+---
+
+### Tiny HTTPd
+
+[![License: GPL v3](https://img.shields.io/badge/license-GPL%20v3-orange.svg)](https://opensource.org/licenses/GPL-3.0)
+
+**链接**：[Tiny HTTPd download | SourceForge.net](https://sourceforge.net/projects/tinyhttpd/)  
+**中文注释版**：[cbsheng/tinyhttpd: tinyhttpd 的详细注释版，十分适合入门者学习的一个项目](https://github.com/cbsheng/tinyhttpd)  
+**特征**：古老的一个 HTTP 服务器库，目前已经过时了，但适合想了解服务器处理流程的人进行学习。  
+
+#### 要点
+
+---
+
 ## Web-Plugin
 
 ### FastCGI
@@ -248,6 +271,19 @@
 **特征**：基于 socket 的异步网络库，仅支持 TCP 网络通讯，用于创建小型独立设备服务器，并为现有项目提供网络支持。  
 
 #### 要点
+
+---
+
+### tcp\_socket
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/EmbeddedLinuxZn/tcp_socket)](https://github.com/EmbeddedLinuxZn/tcp_socket/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/EmbeddedLinuxZn/tcp_socket)](https://github.com/EmbeddedLinuxZn/tcp_socket/commits) | [![GitHub License](https://img.shields.io/github/license/EmbeddedLinuxZn/tcp_socket)]()
+
+**链接**：[EmbeddedLinuxZn/tcp_socket: TCP Socket 封装库 - 简化的 TCP 通信接口，适用于嵌入式 Linux 系统的 TCP 应用开发](https://github.com/EmbeddedLinuxZn/tcp_socket)  
+**特征**：基于 POSIX 接口的 TCP Socket 封装库，旨在简化常见的 TCP 操作。  
+
+#### 要点
+
+- 使用介绍：[告别重复代码！嵌入式 TCP 常用接口封装](https://mp.weixin.qq.com/s/RSnMdTvzqoKZvOooz56d8Q)
 
 ---
 

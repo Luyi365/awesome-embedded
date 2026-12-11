@@ -22,6 +22,19 @@
 
 ---
 
+### RTEdbg
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/RTEdbg/RTEdbg)](https://github.com/RTEdbg/RTEdbg/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/RTEdbg/RTEdbg)](https://github.com/RTEdbg/RTEdbg/commits) | [![GitHub License](https://img.shields.io/github/license/RTEdbg/RTEdbg)]()
+
+**链接**：[RTEdbg/RTEdbg: A fast and flexible data logging/tracing toolkit for software testing, debugging, and visualization. Features minimally intrusive C/C++ code instrumentation, a host-based decoding application, and demo code. It is essentially an fprintf() function that runs on the host instead of the embedded system.](https://github.com/RTEdbg/RTEdbg)  
+**特征**：一个实时固件分析、测试和调试工具包，能在不中断执行的状态下对程序进行跟踪分析。  
+
+#### 要点
+
+- 使用介绍：[RTEdbg —— 嵌入式实时调试的"瑞士军刀"](https://mp.weixin.qq.com/s/vjWUT5w3NjIEdrKeofz6CQ)
+
+---
+
 ## 异常捕捉
 
 ### try

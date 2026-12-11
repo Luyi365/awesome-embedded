@@ -113,6 +113,7 @@ A good open-source project is the result of community effort. If anything below 
 - [LwMEM](./mem-fs-lib/README.en.md#lwmem) - Professional memory management library with C++-like wrapper functions. It permits fragmented memory use and emphasizes RTOS thread safety.
 - [jemalloc](./mem-fs-lib/README.en.md#jemalloc) - A high-performance memory allocator suitable for large-scale memory allocation and release in multithreaded environments.
 - [LWMalloc](./mem-fs-lib/README.en.md#lwmalloc) - Lightweight dynamic memory allocator for Linux, designed to replace the default ptmalloc allocator with better performance and memory usage.
+- [dlmalloc](./mem-fs-lib/README.en.md#dlmalloc) - Lightweight dynamic memory allocator with additional memory monitoring and exception logging, making it a great fit for bare-metal projects as a replacement for the native malloc library.
 
 ### [Read/Write Wrapper Layer](./mem-fs-lib/README.en.md#readwrite-wrapper-layer)
 
@@ -229,6 +230,8 @@ A good open-source project is the result of community effort. If anything below 
 - [LightTPD](./protocol-format-parser-lib/README.en.md#lighttpd) - A lightweight, high-performance open-source Web server designed for high-concurrency, low-memory-use scenarios. It is more suitable for embedded devices than Apache or Nginx.
 - [Mongoose](./protocol-format-parser-lib/README.en.md#mongoose) - An event-driven networking library for C / C++. Besides the basic protocol stack, it includes HTTP and MQTT service protocols, runs on bare metal and RTOS, and includes a UI builder. Commercial use has paid restrictions.
 - [Boa](./protocol-format-parser-lib/README.en.md#boa) - A small open-source Web server for embedded applications. It has not been maintained since 2005 and has known security vulnerabilities, so it is not recommended.
+- [mini-httpd](./protocol-format-parser-lib/README.en.md#mini-httpd) - Ultra-lightweight server with support for CGI, SSI, HTTPS, and more.
+- [Tiny HTTPd](./protocol-format-parser-lib/README.en.md#tiny-httpd) - An old HTTP server library that's now outdated, but a good fit for anyone who wants to learn how servers handle requests.
 
 ### [Web-Plugin](./protocol-format-parser-lib/README.en.md#web-plugin)
 
@@ -252,6 +255,7 @@ A good open-source project is the result of community effort. If anything below 
 - [onps](./protocol-format-parser-lib/README.en.md#onps) - Domestic network protocol stack with the same design goal as Lwip, for resource-constrained microcontroller systems, providing a complete ethernet/ppp/tcp/ip protocol-family implementation. It comes with very detailed documentation, making it a great read for Chinese developers.
 - [wolfIP](./protocol-format-parser-lib/README.en.md#wolfip) - A tiny TCP/IP stack with no dynamic memory allocation, intended as a better alternative to lwIP and designed to work seamlessly with the wolfSSL library.
 - [dyad](./protocol-format-parser-lib/README.en.md#dyad) - Socket-based asynchronous networking library. It supports only TCP communication, for creating small standalone device servers and adding network support to existing projects.
+- [tcp_socket](./protocol-format-parser-lib/README.en.md#tcp_socket) - TCP Socket wrapper library based on the POSIX interface, designed to simplify common TCP operations.
 
 ### [SSH](./protocol-format-parser-lib/README.en.md#ssh)
 
@@ -358,6 +362,7 @@ A good open-source project is the result of community effort. If anything below 
 - [LwPRINTF](./log-term-lib/README.en.md#lwprintf) - Safe, concise standard-output utility library that allows multiple output streams to be redirected; all APIs are reentrant.
 - [EasyLogger](./log-term-lib/README.en.md#easylogger) - A relatively comprehensive logging library supporting dynamic filtering and color selection. It emphasizes thread safety and supports asynchronous and buffered output modes.
 - [zlog](./log-term-lib/README.en.md#zlog) - A pure C logging function library that is highly reliable, high-performance, thread-safe, flexible, and conceptually clear; it does not support content filtering or parsing.
+- [logger](./log-term-lib/README.en.md#logger) - Simple, easy-to-use logging library with colors, timestamps, and locking. It supports both synchronous and asynchronous modes and works with bare-metal systems and FreeRTOS.
 
 ### [Terminal Interaction](./log-term-lib/README.en.md#terminal-interaction)
 
@@ -370,6 +375,7 @@ A good open-source project is the result of community effort. If anything below 
 - [Xradio_console](./log-term-lib/README.en.md#xradio_console) - Console library extracted from Allwinner's XR806 chip. Its commands use a hierarchical structure, making it suitable when there are many commands; it is based on RTOS.
 - [easyShell](./log-term-lib/README.en.md#easyshell) - Simple and easy-to-use microcontroller shell that supports Tab completion.
 - [esh](./log-term-lib/README.en.md#esh) - A library that turns a serial port into a shell, supporting C/C++/assembly; user commands can be registered at compile time.
+- [CherrySH](./log-term-lib/README.en.md#cherrysh) - Feature-packed shell library that feels as powerful as a PC terminal, with completion, history, and more. It supports bare metal and RTOS.
 
 ---
 
@@ -518,6 +524,7 @@ A good open-source project is the result of community effort. If anything below 
 - [EFSMC](./kernel-framework-lib/README.en.md#efsmc) - An event-driven finite state machine that avoids naming conflicts through careful design. It is simple, convenient, and standardized to use.
 - [signals_slots](./kernel-framework-lib/README.en.md#signals_slots) - A lightweight signal-and-slot framework that simplifies event-driven programming.
 - [UML State Machine in C](./kernel-framework-lib/README.en.md#uml-state-machine-in-c) - Multi-platform, lightweight state-machine framework supporting finite state machines and hierarchical state machines, with logging functionality.
+- [TinyFSM](./kernel-framework-lib/README.en.md#tinyfsm) - Modern C++ finite state machine framework, contained in a single header file with no dependencies.
 
 ### [Dynamic Loading](./kernel-framework-lib/README.en.md#dynamic-loading)
 
@@ -530,6 +537,7 @@ A good open-source project is the result of community effort. If anything below 
 ### [Coredump](./exception-test-lib/README.en.md#coredump)
 
 - [CmBacktrace](./exception-test-lib/README.en.md#cmbacktrace) - A renowned error-tracing library for ARM Cortex-M series MCUs; pretty much any project that's even a little complex adds this library.
+- [RTEdbg](./exception-test-lib/README.en.md#rtedbg) - A real-time firmware analysis, testing, and debugging toolkit that can trace and analyze a program without interrupting execution.
 
 ### [Exception Handling](./exception-test-lib/README.en.md#exception-handling)
 
@@ -612,7 +620,7 @@ A good open-source project is the result of community effort. If anything below 
 ### [RTOS](./sys-thread-lib/README.en.md#rtos)
 
 - [KLite](./sys-thread-lib/README.en.md#klite) - A very concise and easy-to-use RTOS with the most basic practical kernel functions. It is suitable for simple RTOS projects that need rapid deployment.
-- [FreeRTOS](./sys-thread-lib/README.en.md#freertos) - An OS used by many small vendors, with abundant online materials. It is fairly conventional and suitable for a basic project preparing to adopt an RTOS.
+- [FreeRTOS](./sys-thread-lib/README.en.md#freertos) - The real-time system of choice for many vendors, with comprehensive online resources; its strengths are stability and a large developer community.
 - [uC/OS](./sys-thread-lib/README.en.md#ucos) - Relatively popular OS in the early days. Its features are similar to FreeRTOS, but it has somewhat stronger functionality.
 - [RT-Thread](./sys-thread-lib/README.en.md#rt-thread) - A shining star among domestic products, an excellent and practical RTOS with multiple components and extra functions. Its detailed documentation makes it very suitable for an OS project starting from scratch.
 - [RTX](./sys-thread-lib/README.en.md#rtx) - ARM's RTOS, with strong compatibility with Keil.
@@ -652,6 +660,7 @@ A good open-source project is the result of community effort. If anything below 
 
 - [ROS](./sys-thread-lib/README.en.md#ros-1) - A well-known open-source robot operating system in the industry that implements a complete set of software libraries and tools.
 - [AimRT](./sys-thread-lib/README.en.md#aimrt) - A runtime development framework built with Modern C++ for modern robotics. It provides comprehensive plugin development interfaces, is highly extensible, and compatible with other ROS ecosystems.
+- [Link-U OS](./sys-thread-lib/README.en.md#link-u-os) - Embodied intelligence operating system built by AgiBot, designed for modern robots, with simulation verification, motion-control training, and more.
 
 ### [Unix](./sys-thread-lib/README.en.md#unix)
 
@@ -730,6 +739,7 @@ A good open-source project is the result of community effort. If anything below 
 - [sds](./engine-sim-lib/README.en.md#sds) - A simple dynamic-string library that uses heap memory and imitates the C++ `string` type in C.
 - [STR](./engine-sim-lib/README.en.md#str) - String-processing library with string splitting, trimming, searching, and error-checking functions.
 - [etl](./engine-sim-lib/README.en.md#etl) - C++ template library (STL) for embedded systems, designed to define fixed sizes for containers at compile time.
+- [OpenMPTL](./engine-sim-lib/README.en.md#openmptl) - C++ template library for accessing registers and peripherals, similar to a hardware abstraction layer, with simulation support.
 - [LW_OOPC](./engine-sim-lib/README.en.md#lw_oopc) - Object-oriented programming extension for embedded systems. It has been updated and optimized across multiple versions based on the original source and is simple to use.
 - [PLOOC](./engine-sim-lib/README.en.md#plooc) - Provides object-oriented programming extensions in C, including private members, inheritance, overloading, and more.
 - [vlib](./engine-sim-lib/README.en.md#vlib) - C-language template library providing functionality similar to C++ STL, including common containers and support for arbitrary data types.

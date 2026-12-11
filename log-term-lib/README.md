@@ -3,7 +3,7 @@
 **中文** | [English](README.en.md)
 <!-- i18n:language-selector:end -->
 
-> 终端、shell、cli、log 等都有很多名称，这里就将只能输出或用于存储日志的库叫作日志库，而能够输入输出或命令解析的库叫作终端库。
+> 终端、shell、cli、log 等都有很多名称，这里就将只能打印或用于存储日志的库叫作日志库，而能够输入输出或命令解析的库叫作终端库。  
 
 ## LOG 日志
 
@@ -92,6 +92,19 @@
 **特征**：是一个高可靠性、高性能、线程安全、灵活、概念清晰的纯 C 日志函数库，不支持内容过滤和解析。  
 
 #### 要点
+
+---
+
+### logger
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/EmbeddedLinuxZn/logger)](https://github.com/EmbeddedLinuxZn/logger/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/EmbeddedLinuxZn/logger)](https://github.com/EmbeddedLinuxZn/logger/commits) | [![GitHub License](https://img.shields.io/github/license/EmbeddedLinuxZn/logger)]()
+
+**链接**：[EmbeddedLinuxZn/logger: 简易嵌入式日志库](https://github.com/EmbeddedLinuxZn/logger)  
+**特征**：简单好用的日志库，带有颜色、时间戳及锁操作，可选择同/异步模式，适配裸机和 [FreeRTOS](../sys-thread-lib/README.md#freertos)。  
+
+#### 要点
+
+- 使用介绍：[简易嵌入式日志系统设计思路！](https://mp.weixin.qq.com/s/X1ZS7LbFh4MTWA5ocuttPQ)
 
 ---
 
@@ -214,5 +227,18 @@
 #### 要点
 
 - 使用介绍：[谷歌开源轻量级嵌入式 Shell esh](https://mp.weixin.qq.com/s/0mgrsopAJSYN0HHVIaFUyw)
+
+---
+
+### CherrySH
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/cherry-embedded/CherrySH)](https://github.com/cherry-embedded/CherrySH/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/cherry-embedded/CherrySH)](https://github.com/cherry-embedded/CherrySH/commits) | [![GitHub License](https://img.shields.io/github/license/cherry-embedded/CherrySH)]()
+
+**链接**：[cherry-embedded/CherrySH: CherryShell is a tiny and multifunction shell specifically designed for embedded applications](https://github.com/cherry-embedded/CherrySH)  
+**特征**：功能全面的 Shell 库，强大的如 PC 终端，带有补全、历史记录等功能，支持裸机及 RTOS。  
+
+#### 要点
+
+- 移植该库需要调整链接脚本；
 
 ---

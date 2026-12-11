@@ -41,3 +41,11 @@ int data = 0xff;
   ```
 
 ---
+
+## What is IPC
+
+Short for Inter-Process Communication, meaning "communication between processes." It refers to a set of mechanisms provided by an operating system to pass data, synchronize operations, and coordinate tasks between different processes, such as pipes, message queues, signals, sockets, and RPC.
+
+However, the concept of ~~process~~ (pending release) does not apply to concurrent embedded systems, so in the embedded field it may instead refer to "inter-thread communication." Broadly speaking, IPC can refer to communication between any systems.
+
+---

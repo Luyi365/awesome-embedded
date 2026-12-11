@@ -48,6 +48,8 @@
 
 ## Messages
 
+> "Message" is a broad term in embedded systems: communication between threads, processes, or multiple devices can all be called a "message." Since "messages" here is a subcategory under "kernel," the discussion covers message passing on a single-core device, extending only to the thread and process level. Communication between processes can also be called [IPC](./appendix.en.md#what-is-ipc). Communication between multiple devices is collected in the [Interboard Communication](../board-bus-lib/README.en.md#interboard-communication) section.  
+
 ### YAMI4
 
 **Link** - [Inspirel - YAMI4](http://www.inspirel.com/yami4/index.html)  
@@ -224,6 +226,17 @@
 
 **Link** - [kiishor/UML-State-Machine-in-C: A minimalist UML State machine framework for finite state machine and hierarchical state machine in C](https://github.com/kiishor/UML-State-Machine-in-C)  
 **Features** - Multi-platform, lightweight state-machine framework supporting finite state machines and hierarchical state machines, with logging functionality.  
+
+#### Key Points
+
+---
+
+### TinyFSM
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/digint/tinyfsm)](https://github.com/digint/tinyfsm/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/digint/tinyfsm)](https://github.com/digint/tinyfsm/commits) | [![GitHub License](https://img.shields.io/github/license/digint/tinyfsm)]()
+
+**Link** - [TinyFSM - Summary](https://digint.ch/tinyfsm/)  
+**Features** - Modern C++ finite state machine framework, contained in a single header file with no dependencies.  
 
 #### Key Points
 

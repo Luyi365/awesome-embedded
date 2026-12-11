@@ -249,11 +249,12 @@
 **链接**：[FreeRTOS™ - FreeRTOS™](https://www.freertos.org)  
 **可单独使用的组件**：[FreeRTOS Core - FreeRTOS](https://www.freertos.org/zh-cn-cmn-s/freertos-core/overview.html)  
 **依赖于 OS 内核的组件**：[FreeRTOS+ Feature libraries designed to work with FreeRTOS](https://www.freertos.org/zh-cn-cmn-s/FreeRTOS-Plus/index.html)  
-**特征**：很多小厂商会使用的 OS，网上资料比较多，属于中规中矩那种，适合有一个基础项目，准备上 RTOS 的那种。  
+**特征**：很多厂商首选的实时系统，网上资料全面，胜在稳定和开发的人多。  
 
 #### 要点
 
 - ~~参考：FreeRTOS~~（待发布）
+- 内置 5 种堆方案，官方推荐 heap\_4，区别可参考：[FreeRTOS 的 5 种堆方案，如何理解？](https://mp.weixin.qq.com/s/IpFefo7siwIJ7Pj0VW164Q)
 
 ---
 
@@ -641,6 +642,17 @@
 
 **链接**：[aimrt.org](https://aimrt.org/)  
 **特征**：是一个基于 Modern C++ 开发，面向现代机器人领域的运行时开发框架。提供了全面的插件开发接口，具有高度可扩展性，与其他 ROS 生态兼容。  
+
+#### 要点
+
+---
+
+### Link-U OS
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/Link-U-OS/Link-U-OS)](https://github.com/Link-U-OS/Link-U-OS/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Link-U-OS/Link-U-OS)](https://github.com/Link-U-OS/Link-U-OS/commits) | [![GitHub License](https://img.shields.io/github/license/Link-U-OS/Link-U-OS)]()
+
+**链接**：[Link-U-OS/Link-U-OS](https://github.com/Link-U-OS/Link-U-OS)  
+**特征**：智元机器人旗下构建的具身智能操作系统，专为现代化机器人设计，包含仿真验证、运控训练等功能。  
 
 #### 要点
 

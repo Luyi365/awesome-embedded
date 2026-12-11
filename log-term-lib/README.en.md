@@ -3,7 +3,7 @@
 [中文](README.md) | **English**
 <!-- i18n:language-selector:end -->
 
-> Terminals, shells, CLIs, logs, and similar tools have many names. Here, libraries that can only output or store logs are called logging libraries, while libraries that can accept input and output or parse commands are called terminal libraries.
+> Terminals, shells, CLIs, logs, and similar tools have many names. Here, libraries that can only print or store logs are called logging libraries, while those that support input and output or command parsing are called terminal libraries.  
 
 ## LOG Logging
 
@@ -92,6 +92,19 @@
 **Features** - A pure C logging function library that is highly reliable, high-performance, thread-safe, flexible, and conceptually clear; it does not support content filtering or parsing.  
 
 #### Key Points
+
+---
+
+### logger
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/EmbeddedLinuxZn/logger)](https://github.com/EmbeddedLinuxZn/logger/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/EmbeddedLinuxZn/logger)](https://github.com/EmbeddedLinuxZn/logger/commits) | [![GitHub License](https://img.shields.io/github/license/EmbeddedLinuxZn/logger)]()
+
+**Link** - [EmbeddedLinuxZn/logger: A simple embedded logging library](https://github.com/EmbeddedLinuxZn/logger)  
+**Features** - Simple, easy-to-use logging library with colors, timestamps, and locking. It supports both synchronous and asynchronous modes and works with bare-metal systems and [FreeRTOS](../sys-thread-lib/README.en.md#freertos).  
+
+#### Key Points
+
+- Introduction: [Design Ideas for a Simple Embedded Logging System!](https://mp.weixin.qq.com/s/X1ZS7LbFh4MTWA5ocuttPQ)
 
 ---
 
@@ -214,5 +227,18 @@
 #### Key Points
 
 - Introduction: [Google's open-source lightweight embedded shell: esh](https://mp.weixin.qq.com/s/0mgrsopAJSYN0HHVIaFUyw)
+
+---
+
+### CherrySH
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/cherry-embedded/CherrySH)](https://github.com/cherry-embedded/CherrySH/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/cherry-embedded/CherrySH)](https://github.com/cherry-embedded/CherrySH/commits) | [![GitHub License](https://img.shields.io/github/license/cherry-embedded/CherrySH)]()
+
+**Link** - [cherry-embedded/CherrySH: CherryShell is a tiny and multifunction shell specifically designed for embedded applications](https://github.com/cherry-embedded/CherrySH)  
+**Features** - Feature-packed shell library that feels as powerful as a PC terminal, with completion, history, and more. It supports bare metal and RTOS.  
+
+#### Key Points
+
+- Porting this library requires adjusting the linker script;
 
 ---

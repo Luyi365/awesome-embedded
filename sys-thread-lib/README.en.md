@@ -249,11 +249,12 @@
 **Link** - [FreeRTOS™ - FreeRTOS™](https://www.freertos.org)  
 **Independently Usable Components** - [FreeRTOS Core - FreeRTOS](https://www.freertos.org/freertos-core/overview.html)  
 **Components Dependent on the OS Kernel** - [FreeRTOS+ Feature libraries designed to work with FreeRTOS](https://www.freertos.org/FreeRTOS-Plus/index.html)  
-**Features** - An OS used by many small vendors, with abundant online materials. It is fairly conventional and suitable for a basic project preparing to adopt an RTOS.  
+**Features** - The real-time system of choice for many vendors, with comprehensive online resources; its strengths are stability and a large developer community.  
 
 #### Key Points
 
 - ~~Reference: FreeRTOS~~ (to be released)
+- Built-in 5 heap schemes; officially recommends `heap_4`. For the differences, see [How to Understand the 5 FreeRTOS Heap Schemes?](https://mp.weixin.qq.com/s/IpFefo7siwIJ7Pj0VW164Q)
 
 ---
 
@@ -641,6 +642,17 @@
 
 **Link** - [aimrt.org](https://aimrt.org/)  
 **Features** - A runtime development framework built with Modern C++ for modern robotics. It provides comprehensive plugin development interfaces, is highly extensible, and compatible with other ROS ecosystems.  
+
+#### Key Points
+
+---
+
+### Link-U OS
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/Link-U-OS/Link-U-OS)](https://github.com/Link-U-OS/Link-U-OS/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Link-U-OS/Link-U-OS)](https://github.com/Link-U-OS/Link-U-OS/commits) | [![GitHub License](https://img.shields.io/github/license/Link-U-OS/Link-U-OS)]()
+
+**Link** - [Link-U-OS/Link-U-OS](https://github.com/Link-U-OS/Link-U-OS)  
+**Features** - Embodied intelligence operating system built by AgiBot, designed for modern robots, with simulation verification, motion-control training, and more.  
 
 #### Key Points
 

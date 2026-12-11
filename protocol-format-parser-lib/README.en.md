@@ -40,6 +40,29 @@
 
 ---
 
+### mini-httpd
+
+[![License: GPL v3](https://img.shields.io/badge/license-GPL%20v3-orange.svg)](https://opensource.org/licenses/GPL-3.0)
+
+**Link** - [mini-httpd - Summary \[Savannah\]](https://savannah.nongnu.org/projects/mini-httpd)  
+**Features** - Ultra-lightweight server with support for CGI, SSI, HTTPS, and more.  
+
+#### Key Points
+
+---
+
+### Tiny HTTPd
+
+[![License: GPL v3](https://img.shields.io/badge/license-GPL%20v3-orange.svg)](https://opensource.org/licenses/GPL-3.0)
+
+**Link** - [Tiny HTTPd download | SourceForge.net](https://sourceforge.net/projects/tinyhttpd/)  
+**Chinese Annotated Version** - [cbsheng/tinyhttpd: A detailed annotated version of tinyhttpd, ideal for beginners](https://github.com/cbsheng/tinyhttpd)  
+**Features** - An old HTTP server library that's now outdated, but a good fit for anyone who wants to learn how servers handle requests.  
+
+#### Key Points
+
+---
+
 ## Web-Plugin
 
 ### FastCGI
@@ -248,6 +271,19 @@
 **Features** - Socket-based asynchronous networking library. It supports only TCP communication, for creating small standalone device servers and adding network support to existing projects.  
 
 #### Key Points
+
+---
+
+### tcp\_socket
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/EmbeddedLinuxZn/tcp_socket)](https://github.com/EmbeddedLinuxZn/tcp_socket/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/EmbeddedLinuxZn/tcp_socket)](https://github.com/EmbeddedLinuxZn/tcp_socket/commits) | [![GitHub License](https://img.shields.io/github/license/EmbeddedLinuxZn/tcp_socket)]()
+
+**Link** - [EmbeddedLinuxZn/tcp_socket: TCP Socket wrapper library - A simplified TCP communication interface for embedded Linux TCP application development](https://github.com/EmbeddedLinuxZn/tcp_socket)  
+**Features** - TCP Socket wrapper library based on the POSIX interface, designed to simplify common TCP operations.  
+
+#### Key Points
+
+- Introduction: [Say Goodbye to Repetitive Code! A Wrapper for Common Embedded TCP Interfaces](https://mp.weixin.qq.com/s/RSnMdTvzqoKZvOooz56d8Q)
 
 ---
 

@@ -48,6 +48,8 @@
 
 ## 消息
 
+> “消息”在嵌入式领域是一个很宽泛的词，线程的通信、进程的通信、多设备的通信都可以称为“消息”。而这里的“消息”是基于“内核”的子项，所以讨论的是单核设备的消息传递，仅延展到线程和进程级别，其中进程的通信也可以叫作 [IPC](./appendix.md#什么是-ipc) 。而多设备的通信则被收纳到[板间通信](../board-bus-lib/README.md#板间通信)一节中。  
+
 ### YAMI4
 
 **链接**：[Inspirel - YAMI4](http://www.inspirel.com/yami4/index.html)  
@@ -224,6 +226,17 @@
 
 **链接**：[kiishor/UML-State-Machine-in-C: A minimalist UML State machine framework for finite state machine and hierarchical state machine in C](https://github.com/kiishor/UML-State-Machine-in-C)  
 **特征**：多平台、轻量级状态机框架，支持有限状态机和分层状态机，带有日志记录功能。  
+
+#### 要点
+
+---
+
+### TinyFSM
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/digint/tinyfsm)](https://github.com/digint/tinyfsm/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/digint/tinyfsm)](https://github.com/digint/tinyfsm/commits) | [![GitHub License](https://img.shields.io/github/license/digint/tinyfsm)]()
+
+**链接**：[TinyFSM - Summary](https://digint.ch/tinyfsm/)  
+**特征**：基于 C++ 的现代化有限状态机框架，仅一个头文件，无依赖。  
 
 #### 要点
 

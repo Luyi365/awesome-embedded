@@ -82,6 +82,15 @@
 
 ---
 
+### dlmalloc
+
+**链接**：[A Memory Allocator](https://gee.cs.oswego.edu/dl/html/malloc.html)  
+**特征**：轻量级动态内存分配器，额外带有内存监控、异常记录功能，很适合裸机项目替代原生的 malloc 库使用。  
+
+#### 要点
+
+---
+
 ## 读写封装层
 
 ### flashMultipleErase

@@ -113,6 +113,7 @@
 - [LwMEM](./mem-fs-lib/README.md#lwmem)：专业内存管理库，类 C++ 封装函数，允许使用碎片内存，注重 RTOS 的线程安全。
 - [jemalloc](./mem-fs-lib/README.md#jemalloc)：高性能的内存分配器，适合处理多线程环境下大规模内存分配和释放的场景。
 - [LWMalloc](./mem-fs-lib/README.md#lwmalloc)：适用于 Linux 的轻量级动态内存分配器，旨在替代默认分配器 ptmalloc，性能和内存使用量都更优。
+- [dlmalloc](./mem-fs-lib/README.md#dlmalloc)：轻量级动态内存分配器，额外带有内存监控、异常记录功能，很适合裸机项目替代原生的 malloc 库使用。
 
 ### [读写封装层](./mem-fs-lib/README.md#读写封装层)
 
@@ -229,6 +230,8 @@
 - [LightTPD](./protocol-format-parser-lib/README.md#lighttpd)：是一个轻量级、高性能的 开源 Web 服务器，专为高并发、低内存占用 的场景设计。相比 Apache 或 Nginx 更适合嵌入式设备。
 - [Mongoose](./protocol-format-parser-lib/README.md#mongoose)：C / C++ 的事件驱动网络库，除了基本协议栈还了内置 HTTP、MQTT 等服务协议，可在裸机及 RTOS 上运行，带有 UI 构建器。商用有付费限制。
 - [Boa](./protocol-format-parser-lib/README.md#boa)：开源的小型 Web 服务器，适用于嵌入式应用。于 2005 起不再更新维护，目前存在已知安全漏洞，不推荐使用。
+- [mini-httpd](./protocol-format-parser-lib/README.md#mini-httpd)：超轻量服务器，支持 CGI、SSI、HTTPS 等功能。
+- [Tiny HTTPd](./protocol-format-parser-lib/README.md#tiny-httpd)：古老的一个 HTTP 服务器库，目前已经过时了，但适合想了解服务器处理流程的人进行学习。
 
 ### [Web-Plugin](./protocol-format-parser-lib/README.md#web-plugin)
 
@@ -252,6 +255,7 @@
 - [onps](./protocol-format-parser-lib/README.md#onps)：国产网络协议栈，设计目标与 Lwip 相同，适用于资源受限的单片机系统，提供完整地 ethernet/ppp/tcp/ip 协议族实现。有非常详细的介绍，很适合国人读阅。
 - [wolfIP](./protocol-format-parser-lib/README.md#wolfip)：无动态内存分配的微型 TCP/IP 协议栈，旨在提供比 lwIP 更好的替代方案，并与 wolfSSL 库无缝配合。
 - [dyad](./protocol-format-parser-lib/README.md#dyad)：基于 socket 的异步网络库，仅支持 TCP 网络通讯，用于创建小型独立设备服务器，并为现有项目提供网络支持。
+- [tcp_socket](./protocol-format-parser-lib/README.md#tcp_socket)：基于 POSIX 接口的 TCP Socket 封装库，旨在简化常见的 TCP 操作。
 
 ### [SSH](./protocol-format-parser-lib/README.md#ssh)
 
@@ -358,6 +362,7 @@
 - [LwPRINTF](./log-term-lib/README.md#lwprintf)：安全简约的标准输出功能库，允许重定向多个输出流，所有 API 均可重入。
 - [EasyLogger](./log-term-lib/README.md#easylogger)：功能较全面的日志库，支持动态过滤和颜色选择，注重线程安全，且支持异步输出及缓冲输出模式。
 - [zlog](./log-term-lib/README.md#zlog)：是一个高可靠性、高性能、线程安全、灵活、概念清晰的纯 C 日志函数库，不支持内容过滤和解析。
+- [logger](./log-term-lib/README.md#logger)：简单好用的日志库，带有颜色、时间戳及锁操作，可选择同/异步模式，适配裸机和 FreeRTOS。
 
 ### [终端交互](./log-term-lib/README.md#终端交互)
 
@@ -370,6 +375,7 @@
 - [Xradio_console](./log-term-lib/README.md#xradio_console)：从全志科技 xr806 芯片里提取的控制台库，命令采用分层结构，适合有多命令的时候，基于 RTOS。
 - [easyShell](./log-term-lib/README.md#easyshell)：简单易用的单片机 shell，支持 tab 补全。
 - [esh](./log-term-lib/README.md#esh)：将串口做成 shell 的库，支持 C/C++/汇编语言，用户命令可在编译期登记。
+- [CherrySH](./log-term-lib/README.md#cherrysh)：功能全面的 Shell 库，强大的如 PC 终端，带有补全、历史记录等功能，支持裸机及 RTOS。
 
 ---
 
@@ -518,6 +524,7 @@
 - [EFSMC](./kernel-framework-lib/README.md#efsmc)：基于事件驱动的有限状态机，通过巧妙设计，避免了命名冲突的问题。使用起来简单、方便、规范。
 - [signals_slots](./kernel-framework-lib/README.md#signals_slots)：轻量级信号与槽框架，简化事件驱动编程。
 - [UML State Machine in C](./kernel-framework-lib/README.md#uml-state-machine-in-c)：多平台、轻量级状态机框架，支持有限状态机和分层状态机，带有日志记录功能。
+- [TinyFSM](./kernel-framework-lib/README.md#tinyfsm)：基于 C++ 的现代化有限状态机框架，仅一个头文件，无依赖。
 
 ### [动态加载](./kernel-framework-lib/README.md#动态加载)
 
@@ -530,6 +537,7 @@
 ### [Coredump](./exception-test-lib/README.md#coredump)
 
 - [CmBacktrace](./exception-test-lib/README.md#cmbacktrace)：赫赫有名的错误追踪库，针对 ARM Cortex-M 系列的 MCU，基本上稍复杂一点的项目都会加上这个功能库。
+- [RTEdbg](./exception-test-lib/README.md#rtedbg)：一个实时固件分析、测试和调试工具包，能在不中断执行的状态下对程序进行跟踪分析。
 
 ### [异常捕捉](./exception-test-lib/README.md#异常捕捉)
 
@@ -612,7 +620,7 @@
 ### [RTOS](./sys-thread-lib/README.md#rtos)
 
 - [KLite](./sys-thread-lib/README.md#klite)：最简洁易用的 RTOS，附带最基本实用的内核功能。适合需要快速部署的简单 RTOS 项目。
-- [FreeRTOS](./sys-thread-lib/README.md#freertos)：很多小厂商会使用的 OS，网上资料比较多，属于中规中矩那种，适合有一个基础项目，准备上 RTOS 的那种。
+- [FreeRTOS](./sys-thread-lib/README.md#freertos)：很多厂商首选的实时系统，网上资料全面，胜在稳定和开发的人多。
 - [uC/OS](./sys-thread-lib/README.md#ucos)：早期比较流行的 OS，和 FreeRTOS 特征差不多，功能比它强一些。
 - [RT-Thread](./sys-thread-lib/README.md#rt-thread)：国产里耀眼的星星，非常好且实用的 RTOS，附带多个组件和附加功能，文档详细，非常适合一个空白期的 OS 项目。
 - [RTX](./sys-thread-lib/README.md#rtx)：ARM 公司的 RTOS，和 Keil 适配性较强。
@@ -652,6 +660,7 @@
 
 - [ROS](./sys-thread-lib/README.md#ros-1)：业界有名的开源机器人操作系统，它实现了一整套的软件库和工具集。
 - [AimRT](./sys-thread-lib/README.md#aimrt)：是一个基于 Modern C++ 开发，面向现代机器人领域的运行时开发框架。提供了全面的插件开发接口，具有高度可扩展性，与其他 ROS 生态兼容。
+- [Link-U OS](./sys-thread-lib/README.md#link-u-os)：智元机器人旗下构建的具身智能操作系统，专为现代化机器人设计，包含仿真验证、运控训练等功能。
 
 ### [Unix](./sys-thread-lib/README.md#unix)
 
@@ -730,6 +739,7 @@
 - [sds](./engine-sim-lib/README.md#sds)：简单动态字符串库，使用堆内存，其作用就是在 C 语言中仿照 C++ 的 string 类型。
 - [STR](./engine-sim-lib/README.md#str)：字符串处理库，拥有字符串分割/修剪/搜索/查错等功能。
 - [etl](./engine-sim-lib/README.md#etl)：适用于嵌入式的 C++ 模板库（STL），旨在编译时为容器定义固定大小。
+- [OpenMPTL](./engine-sim-lib/README.md#openmptl)：用于访问寄存器和外设的 C++ 模板库，类似于硬件抽象层的作用，带有仿真功能。
 - [LW_OOPC](./engine-sim-lib/README.md#lw_oopc)：适合嵌入式的面向对象的编程扩展，在源码的基础上进行了多个版本的更新优化，简单易用。
 - [PLOOC](./engine-sim-lib/README.md#plooc)：在 C 语言中提供面向对象的编程扩展，可以实现私有成员、继承、重载等功能。
 - [vlib](./engine-sim-lib/README.md#vlib)：C 语言模板库，提供了类似 C++ STL 的功能，包含了常用的容器，且可以使用任意数据类型。

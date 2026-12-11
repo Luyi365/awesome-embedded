@@ -55,6 +55,17 @@
 
 ---
 
+### OpenMPTL
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/digint/openmptl)](https://github.com/digint/openmptl/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/digint/openmptl)](https://github.com/digint/openmptl/commits) | [![GitHub License](https://img.shields.io/github/license/digint/openmptl)]()
+
+**Link** - [OpenMPTL - Summary](https://digint.ch/openmptl/)  
+**Features** - C++ template library for accessing registers and peripherals, similar to a hardware abstraction layer, with simulation support.  
+
+#### Key Points
+
+---
+
 ### LW\_OOPC
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/Akagi201/lw_oopc)](https://github.com/Akagi201/lw_oopc/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Akagi201/lw_oopc)](https://github.com/Akagi201/lw_oopc/commits) | [![GitHub License](https://img.shields.io/github/license/Akagi201/lw_oopc)]()

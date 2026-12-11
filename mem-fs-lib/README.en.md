@@ -82,6 +82,15 @@
 
 ---
 
+### dlmalloc
+
+**Link** - [A Memory Allocator](https://gee.cs.oswego.edu/dl/html/malloc.html)  
+**Features** - Lightweight dynamic memory allocator with additional memory monitoring and exception logging, making it a great fit for bare-metal projects as a replacement for the native malloc library.  
+
+#### Key Points
+
+---
+
 ## Read/Write Wrapper Layer
 
 ### flashMultipleErase

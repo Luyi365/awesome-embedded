@@ -55,6 +55,17 @@
 
 ---
 
+### OpenMPTL
+
+[![GitHub Repo stars](https://img.shields.io/github/stars/digint/openmptl)](https://github.com/digint/openmptl/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/digint/openmptl)](https://github.com/digint/openmptl/commits) | [![GitHub License](https://img.shields.io/github/license/digint/openmptl)]()
+
+**链接**：[OpenMPTL - Summary](https://digint.ch/openmptl/)  
+**特征**：用于访问寄存器和外设的 C++ 模板库，类似于硬件抽象层的作用，带有仿真功能。  
+
+#### 要点
+
+---
+
 ### LW\_OOPC
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/Akagi201/lw_oopc)](https://github.com/Akagi201/lw_oopc/stargazers) | [![GitHub last commit](https://img.shields.io/github/last-commit/Akagi201/lw_oopc)](https://github.com/Akagi201/lw_oopc/commits) | [![GitHub License](https://img.shields.io/github/license/Akagi201/lw_oopc)]()
